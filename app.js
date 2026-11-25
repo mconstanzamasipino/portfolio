@@ -63,6 +63,9 @@ const I18N = {
     's2-int-sub':'— hover ✦',
     'int-1':'Packaging','int-2':'Interactive design','int-3':'Musicals','int-4':'Music','int-5':'US pop culture','int-6':'Crafts','int-7':'Books','int-8':'Guitar &amp; singing','int-9':'Dance','int-10':'Editorial design','int-11':'Branding','int-12':'English B2','int-13':'UX/UI Design',
     's2-exp-sub':'— my journey',
+    'exp-aden-yr':'2026 — PRESENT','exp-1-yr':'2023 — PRESENT','exp-4-yr':'2026 — PRESENT',
+    'exp-loc-aden':'Growth team',
+    'exp-aden-p':'I work as a graphic designer on the Growth team at ADEN International Business School. I design the pieces behind its acquisition and growth strategies: paid-campaign ads, social content, landing pages and promotional materials for its programs, working alongside the marketing team so every piece communicates clearly and converts.',
     'exp-loc-remote':'remote · worldwide','exp-loc-andorra':'Andorra · remote','exp-loc-andorra2':'Andorra · remote','exp-loc-miami':'USA · remote',
     'exp-1-p':'I serve clients from Argentina, the US, Spain, Australia, South Africa and other countries. I design social content, branding and visual identity, and documents tailored to each client\u2019s brand. With 45+ completed projects, I learned to listen to what each client needs and translate it into designs that don\u2019t just look good, but communicate and connect.',
     'exp-2-p':'A digital marketing agency specialized in fitness-world creators. It\u2019s where I truly trained as a designer in a demanding professional setting. I managed up to 10 simultaneous projects, built visual identities from scratch and designed social content with monthly planning. I learned to work with real deadlines, organize with Notion and Slack, and understand that in a 20-person team everyone\u2019s work impacts the rest.',
@@ -282,6 +285,8 @@ const overlay=document.getElementById('overlay');
 const shotsEl=document.getElementById('m-shots');
 const shotsPlaceholder=shotsEl?shotsEl.innerHTML:'';
 const carouselHint=document.querySelector('.carousel-hint');
+let curProjName='';
+function altTxt(){ return (curProjName||'Proyecto')+' — '+(lang==='en'?'design piece':'pieza de diseño'); }
 function mlStack(g, ar){
   const s=g.slides;
   const lbl = lang==='en'? (g.label_en||g.label_es) : g.label_es;
@@ -294,7 +299,7 @@ function mlStack(g, ar){
   return '<div class="ml-item">'
     + '<div class="ml-stack" data-slides=\''+JSON.stringify(s)+'\' data-cursor="ABRIR" style="--ar:'+ar+'">'
     + peek3 + peek2
-    + '<div class="cover"><img src="'+cover+'" alt="" loading="lazy"></div>'
+    + '<div class="cover"><img src="'+cover+'" alt="'+altTxt()+'" loading="lazy"></div>'
     + '<span class="ml-count">▦ '+s.length+'</span>'
     + '</div>'
     + '<div class="ml-lbl">'+lbl+'<span>'+s.length+' '+word+'</span></div>'
@@ -311,7 +316,7 @@ function renderGallery(G){
     h+='<div class="ml-group"><h4>'+(lang==='en'?'Static posts':'Estáticos')+'</h4><div class="ml-row cols-2">';
     h+=G.estaticos.map(r=>{
       const lbl = r.label_es ? (lang==='en'?(r.label_en||r.label_es):r.label_es) : '';
-      return '<div class="ml-item"><div class="est-shot" data-cursor="AMPLIAR"><img src="'+r.thumb+'" alt="" loading="lazy"></div>'+(lbl?'<div class="ml-lbl">'+lbl+'</div>':'')+'</div>';
+      return '<div class="ml-item"><div class="est-shot" data-cursor="AMPLIAR"><img src="'+r.thumb+'" alt="'+altTxt()+'" loading="lazy"></div>'+(lbl?'<div class="ml-lbl">'+lbl+'</div>':'')+'</div>';
     }).join('');
     h+='</div></div>';
   }
@@ -323,7 +328,7 @@ function renderGallery(G){
   if(G.portadas && G.portadas.length){
     h+='<div class="ml-group"><h4>'+(lang==='en'?'Reel covers':'Portadas')+'</h4><div class="ml-row reels">';
     h+=G.portadas.map(r=>{
-      const reel='<div class="ml-reel is-portada ml-portada" data-cursor="AMPLIAR"><img src="'+r.thumb+'" alt="" loading="lazy"><span class="ml-kind">'+(lang==='en'?'cover':'portada')+'</span></div>';
+      const reel='<div class="ml-reel is-portada ml-portada" data-cursor="AMPLIAR"><img src="'+r.thumb+'" alt="'+altTxt()+'" loading="lazy"><span class="ml-kind">'+(lang==='en'?'cover':'portada')+'</span></div>';
       const lbl = r.label_es ? (lang==='en'?(r.label_en||r.label_es):r.label_es) : '';
       if(!lbl && !r.views) return reel;
       return '<div class="ml-item">'+reel+'<div class="ml-lbl">'+lbl+(r.views?'<span>▶ '+r.views+'</span>':'')+'</div></div>';
@@ -339,7 +344,7 @@ function renderGallery(G){
     G.empresas.forEach(emp=>{
       const logo = emp.logo ? '<span class="ml-emp-logo" style="background-image:url(\''+emp.logo+'\')"></span>' : '';
       h+='<div class="ml-group ml-group-emp"><h4>'+logo+emp.name+'</h4><div class="ml-empresa">';
-      h+=emp.images.map(s=>'<div class="adshot" data-cursor="AMPLIAR"><img src="'+s+'" alt="" loading="lazy"></div>').join('');
+      h+=emp.images.map(s=>'<div class="adshot" data-cursor="AMPLIAR"><img src="'+s+'" alt="'+altTxt()+'" loading="lazy"></div>').join('');
       h+='</div></div>';
     });
   }
@@ -348,6 +353,7 @@ function renderGallery(G){
 }
 function openProj(key){
   const p=PROJ[key]; if(!p) return;
+  curProjName=p.name;
   document.getElementById('m-file').textContent=p.file;
   document.getElementById('m-client').textContent=p.client;
   document.getElementById('m-name').textContent=p.name;
@@ -362,7 +368,7 @@ function openProj(key){
       if(carouselHint) carouselHint.style.display='none';
     }else if(p.images && p.images.length){
       shotsEl.style.display='';
-      shotsEl.innerHTML = p.images.map(s=>'<div class="shot shot-photo" data-cursor="AMPLIAR"><img src="'+s+'" alt="" loading="lazy"></div>').join('');
+      shotsEl.innerHTML = p.images.map(s=>'<div class="shot shot-photo" data-cursor="AMPLIAR"><img src="'+s+'" alt="'+altTxt()+'" loading="lazy"></div>').join('');
       if(window.__bindHover) window.__bindHover();
       if(carouselHint) carouselHint.style.display='none';
     }else{
@@ -580,9 +586,29 @@ if(fine && hero){
 
   const norm=v=>{ if(half<=0) return v; v%=half; if(v<0) v+=half; return v; };
 
+  // flechas: desplazan una tarjeta con una animación suave
+  let glide=null; // {from,to,t0}
+  const GLIDE_MS=480;
+  function go(dir){
+    const card=track.children[0];
+    const step=card ? card.getBoundingClientRect().width + parseFloat(getComputedStyle(card).marginRight||0) : 384;
+    const from = glide ? glide.to : carousel.scrollLeft;
+    glide={from, to:from+dir*step, t0:performance.now()};
+  }
+  const wrap=carousel.parentElement;
+  wrap.querySelector('.proj-arrow-prev')?.addEventListener('click',()=>go(-1));
+  wrap.querySelector('.proj-arrow-next')?.addEventListener('click',()=>go(1));
+
   function tick(){
+    if(glide){
+      const t=Math.min(1,(performance.now()-glide.t0)/GLIDE_MS);
+      const e=1-Math.pow(1-t,3);
+      pos = norm(glide.from + (glide.to-glide.from)*e);
+      carousel.scrollLeft = pos;
+      if(t>=1) glide=null;
+    }
     // en touch el browser maneja el scroll nativo; solo auto-avanzamos en desktop
-    if(!isTouchDevice() && !pressing && !carousel.querySelector('.proj:hover')){
+    else if(!isTouchDevice() && !pressing && !carousel.querySelector('.proj:hover')){
       pos = norm(pos + SPEED);
       carousel.scrollLeft = pos;
     }
