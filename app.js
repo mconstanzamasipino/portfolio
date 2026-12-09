@@ -247,7 +247,10 @@ const PROJ = {
       reels:[
         {video:'assets/projects/maria-de-lluc/reel-1.mp4'},
         {video:'assets/projects/maria-de-lluc/reel-2.mp4'},
-        {video:'assets/projects/maria-de-lluc/reel-3.mp4'}
+        {video:'assets/projects/maria-de-lluc/reel-3.mp4'},
+        {video:'assets/projects/maria-de-lluc/reel-4.mp4'},
+        {video:'assets/projects/maria-de-lluc/reel-5.mp4'},
+        {video:'assets/projects/maria-de-lluc/reel-6.mp4'}
       ]
     }},
   teresa:{file:'teresa-terol.html',client:'PSICOLOGÍA · ESPAÑA',name:'Teresa Terol',
