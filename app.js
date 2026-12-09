@@ -111,6 +111,7 @@ const I18N = {
     'proj-silvia-meta':'2025 · ANDORRA · MARKETING','proj-silvia-desc':'Reel covers, posts and carousels for Silvia, CEO of La Ofitcina. A clean yet eye-catching feed to win clients — and my first approach to using AI to generate clones of the client.',
     'proj-teresa-meta':'2024–2025 · SPAIN · PSYCHOLOGY','proj-teresa-desc':'AI-generated animated avatars for the psychologist and author of <strong>Mente Umami</strong>. Characters that illustrate situations and make her carousels more engaging.',
     'proj-alex-meta':'2024–2025 · SPAIN · FITNESS','proj-alex-desc':'Reel covers and carousels for the personal trainer. His content jumped from 1K to 100K+ views, with pieces reaching 144K.',
+    'proj-aden-meta':'2026 · BUSINESS SCHOOL · VIDEO ADS','proj-aden-desc':'Video ads and ad graphics for Meta Ads and ChatGPT Ads, with design and motion graphics built to hold attention and lift CTR.',
     'proj-david-meta':'2024–2025 · SPAIN · NUTRITION','proj-david-desc':'Rebranding and full graphics for the integrative women\u2019s nutritionist and his Rompe Los Moldes program, with 100+ success stories. Static posts, carousels and reel covers.'
   }
 };
@@ -119,6 +120,7 @@ const ES = {};
 document.querySelectorAll('[data-i18n]').forEach(el=>{ ES[el.getAttribute('data-i18n')] = el.innerHTML; });
 let lang='es';
 function setLang(l){
+  if(l!=='en') l='es';
   lang=l;
   const dict = l==='en' ? I18N.en : ES;
   document.querySelectorAll('[data-i18n]').forEach(el=>{
@@ -161,6 +163,34 @@ popEls.forEach(el=>popIO.observe(el));
 
 /* ---------- PROJECT MODAL ---------- */
 const PROJ = {
+  aden:{file:'aden.html',client:'BUSINESS SCHOOL · ADS',name:'ADEN',
+    desc_es:'Desarrollo los videos para ads y las placas publicitarias de <strong>ADEN</strong> para <strong>Meta Ads</strong> y <strong>ChatGPT Ads</strong>. Cada pieza combina edición, diseño y <strong>motion graphics</strong> pensados para frenar el scroll, retener la atención durante todo el video y generar resultados que impacten en el <strong>CTR</strong>. Integro herramientas de <strong>IA</strong> en el proceso para producir más variantes y testear qué creatividad rinde mejor.',
+    desc_en:'I produce the video ads and ad graphics for <strong>ADEN</strong> on <strong>Meta Ads</strong> and <strong>ChatGPT Ads</strong>. Each piece combines editing, design and <strong>motion graphics</strong> built to stop the scroll, hold attention through the whole video and drive results that move <strong>CTR</strong>. I bring <strong>AI</strong> tools into the process to produce more variants and test which creative performs best.',
+    deliv_es:['Videos para ads','Motion graphics','Edición de video','Placas publicitarias','Meta Ads y ChatGPT Ads'],
+    deliv_en:['Video ads','Motion graphics','Video editing','Ad graphics','Meta Ads & ChatGPT Ads'],
+    gallery:{videos:[
+      {name:'Growth Marketing', items:[
+        {video:'assets/projects/aden/growth-1.mp4'},
+        {video:'assets/projects/aden/growth-2.mp4'}
+      ]},
+      {name:'Big Data', items:[
+        {video:'assets/projects/aden/bigdata-1.mp4'}
+      ]},
+      {name:'Capital Humano', items:[
+        {video:'assets/projects/aden/capital-humano-1.mp4'}
+      ]},
+      {name:'Ciberseguridad', items:[
+        {video:'assets/projects/aden/ciberseguridad-1.mp4'},
+        {video:'assets/projects/aden/ciberseguridad-2.mp4'}
+      ]}
+    ],
+    placas:[
+      {thumb:'assets/projects/aden/placa-bigdata.jpg', label_es:'Big Data & Business Analytics', label_en:'Big Data & Business Analytics'},
+      {thumb:'assets/projects/aden/placa-ciber-1.jpg', label_es:'Ciberseguridad', label_en:'Cybersecurity'},
+      {thumb:'assets/projects/aden/placa-ciber-2.jpg', label_es:'Ciberseguridad', label_en:'Cybersecurity'},
+      {thumb:'assets/projects/aden/placa-capital-humano.jpg', label_es:'Remarketing · Capital Humano', label_en:'Remarketing · Human Capital', vertical:true},
+      {thumb:'assets/projects/aden/placa-business-coaching.jpg', label_es:'Remarketing · Business Coaching', label_en:'Remarketing · Business Coaching', vertical:true}
+    ]}},
   viralclip:{file:'viralclip.html',client:'AGENCIA · ANDORRA',name:'Viralclip.io',
     desc_es:'Me sumé como la primera diseñadora gráfica del equipo. Construí alineamientos estéticos para el diseño de anuncios partiendo de la identidad de marca de empresas desarrolladoras de IA, logrando viralizar ads y aumentar las suscripciones de sus clientes.',
     desc_en:'I joined as the team\u2019s first graphic designer. I built aesthetic alignments for ad design starting from the brand identity of AI companies, going viral with ads and boosting their clients\u2019 subscriptions.',
@@ -340,6 +370,23 @@ function renderGallery(G){
     h+=G.reels.map(r=>'<div class="ml-reel has-video" data-video=\''+r.video+'\' data-cursor="VER"><video src="'+r.video+'#t=0.1" muted playsinline preload="metadata"></video><span class="ml-kind">reel</span><span class="ml-play"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="rgba(0,0,0,.45)"/><path d="M10 8l6 4-6 4z" fill="#fff"/></svg></span></div>').join('');
     h+='</div></div>';
   }
+  if(G.videos && G.videos.length){
+    const play='<span class="ml-play"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="rgba(0,0,0,.45)"/><path d="M10 8l6 4-6 4z" fill="#fff"/></svg></span>';
+    G.videos.forEach(grp=>{
+      const allWide=grp.items.every(v=>v.wide);
+      h+='<div class="ml-group"><h4>'+grp.name+'</h4><div class="ml-row '+(allWide?'cols-2':'reels')+'">';
+      h+=grp.items.map(v=>'<div class="ml-reel has-video'+(v.wide?' is-wide':'')+'" data-video=\''+v.video+'\' data-cursor="VER"><video class="ml-preview" src="'+v.video+'" muted playsinline loop preload="metadata"></video><span class="ml-kind">video</span>'+play+'</div>').join('');
+      h+='</div></div>';
+    });
+  }
+  if(G.placas && G.placas.length){
+    h+='<div class="ml-group"><h4>'+(lang==='en'?'Ad graphics':'Placas publicitarias')+'</h4><div class="ml-row cols-3">';
+    h+=G.placas.map(r=>{
+      const lbl = lang==='en'?(r.label_en||r.label_es):r.label_es;
+      return '<div class="ml-item"><div class="est-shot placa'+(r.vertical?' is-vertical':'')+'" data-cursor="AMPLIAR"><img src="'+r.thumb+'" alt="'+altTxt()+'" loading="lazy"></div><div class="ml-lbl">'+lbl+'</div></div>';
+    }).join('');
+    h+='</div></div>';
+  }
   if(G.empresas && G.empresas.length){
     G.empresas.forEach(emp=>{
       const logo = emp.logo ? '<span class="ml-emp-logo" style="background-image:url(\''+emp.logo+'\')"></span>' : '';
@@ -350,6 +397,28 @@ function renderGallery(G){
   }
   h+='</div>';
   return h;
+}
+/* Miniaturas de video: reproducen en silencio y en loop los primeros 10 s mientras están a la vista */
+const PREVIEW_SECS=10;
+let previewIO=null;
+function bindPreviews(){
+  if(previewIO) previewIO.disconnect();
+  const vids=shotsEl?shotsEl.querySelectorAll('video.ml-preview'):[];
+  if(!vids.length) return;
+  previewIO=new IntersectionObserver(ents=>ents.forEach(en=>{
+    const v=en.target;
+    if(en.isIntersecting){ const p=v.play(); if(p&&p.catch) p.catch(()=>{}); }
+    else v.pause();
+  }),{threshold:.25});
+  vids.forEach(v=>{
+    v.muted=true;
+    v.addEventListener('timeupdate',()=>{ if(v.currentTime>=PREVIEW_SECS) v.currentTime=0; });
+    previewIO.observe(v);
+  });
+}
+function stopPreviews(){
+  if(previewIO){ previewIO.disconnect(); previewIO=null; }
+  if(shotsEl) shotsEl.querySelectorAll('video.ml-preview').forEach(v=>v.pause());
 }
 function openProj(key){
   const p=PROJ[key]; if(!p) return;
@@ -364,6 +433,7 @@ function openProj(key){
     if(p.gallery){
       shotsEl.style.display='block';
       shotsEl.innerHTML = renderGallery(p.gallery);
+      bindPreviews();
       if(window.__bindHover) window.__bindHover();
       if(carouselHint) carouselHint.style.display='none';
     }else if(p.images && p.images.length){
@@ -381,6 +451,7 @@ function openProj(key){
   document.body.style.overflow='hidden';
 }
 function closeProj(){
+  stopPreviews();
   overlay.classList.remove('active'); document.body.style.overflow='';
 }
 document.addEventListener('click', e=>{
