@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Packs de social media y creación de contenido: edición, diseño y estrategia de marca.">
+<title>Tarifas Constanza Masi Pino</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Funnel+Display:wght@700;800&family=Archivo:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap">
+<style>
+/* Layout: hoja de tarifas con la identidad del portfolio; tres packs mensuales en fila, servicios únicos y extras debajo, banda verde de cierre */
+:root{
+  --cream:#FFF8EC; --paper:#FBF2E2; --ink:#1A1410; --ink-soft:#5A4E42;
+  --pink:#F35695; --pink-soft:#F8DBDB; --lime:#DDE255; --orange:#F98805; --olive:#264414;
+  --line:rgba(38,68,20,.14);
+  --display:'Dela Gothic One','Archivo Black',Impact,sans-serif;
+  --name:'Funnel Display','Archivo',system-ui,sans-serif;
+  --sans:'Archivo',system-ui,sans-serif;
+  --mono:'Space Mono',ui-monospace,monospace;
+  --tight:-.035em;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:4px}
+
+/* hero */
+.hero{padding-block:56px 40px}
+.eyebrow{font-family:var(--mono);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(3rem,11vw,7rem);line-height:.95;letter-spacing:var(--tight);margin:.25em 0 0;text-transform:uppercase}
+.hero h1 .sig{display:block;font-family:var(--name);font-weight:800;text-transform:none;color:var(--pink);font-size:.4em;line-height:1.05;margin-top:.2em;letter-spacing:-.02em}
+.hero p{max-width:60ch;font-size:1.08rem;color:var(--ink-soft);margin:20px 0 0;text-wrap:pretty}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tag{font-family:var(--mono);font-size:.75rem;padding:5px 12px;border:1.5px solid var(--ink);border-radius:999px}
+
+/* section head */
+section{padding-block:28px}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:22px}
+.sh h2{font-family:var(--display);font-weight:400;font-size:clamp(1.6rem,4.2vw,2.4rem);letter-spacing:var(--tight);text-transform:uppercase;margin:0;line-height:1.05;text-wrap:balance}
+.sh span{font-family:var(--mono);font-size:.8rem;color:var(--ink-soft)}
+
+/* packs */
+.packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.pack{background:var(--paper);border:2px solid var(--ink);border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:18px;min-width:0;position:relative}
+.pack.hot{background:var(--pink);color:#fff}
+.pack.hot .muted,.pack.hot .per{color:rgba(255,255,255,.85)}
+.pack.hot .qty b{background:#fff;color:var(--pink)}
+.pack.hot li::before{background:#fff}
+.badge{position:absolute;top:-14px;right:20px;background:var(--lime);color:var(--ink);font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border:2px solid var(--ink);border-radius:999px;transform:rotate(3deg)}
+.pack h3{font-family:var(--name);font-weight:800;font-size:2.1rem;letter-spacing:-.02em;margin:0;line-height:1}
+.muted{color:var(--ink-soft);font-size:.95rem;margin:6px 0 0}
+.price{font-family:var(--display);font-size:3.3rem;line-height:1;letter-spacing:var(--tight);font-variant-numeric:tabular-nums}
+.price small{font-family:var(--mono);font-size:.85rem;margin-right:4px;vertical-align:.9em}
+.per{font-family:var(--mono);font-size:.8rem;color:var(--ink-soft)}
+.qty{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.qty div{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.qty b{font-family:var(--display);font-weight:400;font-size:1.5rem;letter-spacing:var(--tight);line-height:1;background:var(--ink);color:var(--cream);width:100%;padding:10px 0 8px;border-radius:12px;font-variant-numeric:tabular-nums}
+.qty span{font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em}
+.pack ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:9px;font-size:.95rem}
+.pack li{display:flex;gap:10px;align-items:flex-start}
+.pack li::before{content:"";flex:0 0 8px;height:8px;margin-top:.5em;border-radius:50%;background:var(--pink)}
+.pack li.plus{font-weight:700}
+.fit{margin-top:auto;font-size:.88rem;border-top:1.5px dashed currentColor;padding-top:14px;opacity:.9}
+.fit b{font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;display:block;margin-bottom:2px}
+
+/* one-time */
+.once{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.oc{border:2px solid var(--ink);border-radius:22px;padding:24px;display:grid;grid-template-columns:1fr auto;gap:6px 18px;min-width:0;background:var(--cream)}
+.oc:nth-child(1){background:var(--lime)}
+.oc:nth-child(2){background:var(--pink-soft)}
+.oc h3{font-family:var(--name);font-weight:800;font-size:1.7rem;letter-spacing:-.02em;margin:0;line-height:1.05}
+.oc .p{font-family:var(--display);font-size:2rem;letter-spacing:var(--tight);line-height:1;text-align:right;font-variant-numeric:tabular-nums}
+.oc .p small{display:block;font-family:var(--mono);font-size:.7rem;text-transform:uppercase}
+.oc p{grid-column:1/-1;margin:6px 0 0;font-size:.95rem}
+
+/* extras */
+.extras{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:2px solid var(--ink);border-radius:22px;overflow:hidden;background:var(--paper)}
+.ex{padding:18px 16px;border-right:1.5px solid var(--line);display:flex;flex-direction:column;gap:4px;min-width:0}
+.ex:last-child{border-right:0}
+.ex span{font-size:.9rem}
+.ex b{font-family:var(--display);font-weight:400;font-size:1.6rem;letter-spacing:var(--tight);line-height:1;font-variant-numeric:tabular-nums}
+
+/* how */
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 28px}
+.how div{min-width:0}
+.how h4{font-family:var(--mono);font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;margin:0 0 6px;color:var(--pink)}
+.how p{margin:0;font-size:.95rem;color:var(--ink-soft)}
+
+/* footer band */
+.band{background:var(--olive);color:var(--cream);margin-top:40px}
+.band .wrap{padding-block:44px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.band h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.8rem,5.5vw,3rem);letter-spacing:var(--tight);line-height:1;margin:0;max-width:18ch}
+.band h2 em{font-style:normal;color:var(--lime)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--pink);color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px;border:2px solid var(--cream);transition:transform .15s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}
+.band small{display:block;font-family:var(--mono);font-size:.75rem;opacity:.75;margin-top:10px}
+
+@media (max-width:900px){
+  .packs{grid-template-columns:1fr}
+  .extras{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ex{border-bottom:1.5px solid var(--line)}
+  .how{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  .once{grid-template-columns:1fr}
+  .how{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
+</style>
+
+<header class="hero wrap">
+  <div class="eyebrow">Social media management · Creación de contenido · 2027</div>
+  <h1>Tarifas<span class="sig">Constanza Masi Pino</span></h1>
+  <p>Edición de reels, diseño de carruseles y stories, y estrategia de marca para que tu cuenta se vea profesional y atraiga clientes. Más de 45 proyectos para marcas de Argentina, España, EE.UU. y Australia.</p>
+  <div class="tags">
+    <span class="tag">Real estate</span><span class="tag">Coaches</span><span class="tag">Profesionales</span><span class="tag">Empresas</span>
+  </div>
+</header>
+
+<main>
+<section class="wrap" aria-labelledby="t-packs">
+  <div class="sh"><h2 id="t-packs">Packs mensuales</h2><span>Precios en USD · por mes</span></div>
+  <div class="packs">
+
+    <article class="pack">
+      <div>
+        <h3>Starter</h3>
+        <p class="muted">Para empezar a publicar con constancia y buena imagen.</p>
+      </div>
+      <div><div class="price"><small>USD</small>250</div><div class="per">por mes · 14 piezas</div></div>
+      <div class="qty">
+        <div><b>8</b><span>Reels</span></div>
+        <div><b>4</b><span>Carruseles</span></div>
+        <div><b>2</b><span>Stories</span></div>
+      </div>
+      <ul>
+        <li>Edición de reels: cortes, subtítulos, música y ritmo</li>
+        <li>Diseño de carruseles y stories con tu identidad</li>
+        <li>Portadas de reel incluidas</li>
+        <li>Llamada de bienvenida para conocer tu marca</li>
+        <li>1 ronda de cambios por pieza</li>
+      </ul>
+      <div class="fit"><b>Ideal para</b>Profesionales y marcas que ya tienen claro qué decir y necesitan quien lo edite y diseñe.</div>
+    </article>
+
+    <article class="pack hot">
+      <span class="badge">Más elegido</span>
+      <div>
+        <h3>Crecimiento</h3>
+        <p class="muted">Contenido con estrategia detrás, pensado para sumar seguidores y consultas.</p>
+      </div>
+      <div><div class="price"><small>USD</small>420</div><div class="per">por mes · 28 piezas</div></div>
+      <div class="qty">
+        <div><b>12</b><span>Reels</span></div>
+        <div><b>8</b><span>Carruseles</span></div>
+        <div><b>8</b><span>Stories</span></div>
+      </div>
+      <ul>
+        <li class="plus">Todo lo del Starter, y además:</li>
+        <li>Estrategia y calendario de contenido mensual</li>
+        <li>Ideas, ganchos y guiones para tus reels</li>
+        <li>Copies para cada publicación</li>
+        <li>2 rondas de cambios por pieza</li>
+      </ul>
+      <div class="fit"><b>Ideal para</b>Marcas que quieren crecer y no saben qué publicar cada semana.</div>
+    </article>
+
+    <article class="pack">
+      <div>
+        <h3>Marca completa</h3>
+        <p class="muted">Me ocupo de tu cuenta de punta a punta para que vos solo grabes.</p>
+      </div>
+      <div><div class="price"><small>USD</small>690</div><div class="per">por mes · 44 piezas + gestión</div></div>
+      <div class="qty">
+        <div><b>16</b><span>Reels</span></div>
+        <div><b>12</b><span>Carruseles</span></div>
+        <div><b>16</b><span>Stories</span></div>
+      </div>
+      <ul>
+        <li class="plus">Todo lo del Crecimiento, y además:</li>
+        <li>Programación y publicación de todo el contenido</li>
+        <li>Optimización de perfil: bio, destacadas y portadas</li>
+        <li>Respuesta a comentarios de lunes a viernes</li>
+        <li>Informe mensual de métricas y reunión de resultados</li>
+      </ul>
+      <div class="fit"><b>Ideal para</b>Desarrolladoras, inmobiliarias y empresas que quieren delegar las redes por completo.</div>
+    </article>
+
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="t-once">
+  <div class="sh"><h2 id="t-once">Para arrancar con todo</h2><span>Pago único · se suman a cualquier pack</span></div>
+  <div class="once">
+    <article class="oc">
+      <h3>Estrategia de marca</h3>
+      <div class="p">180<small>USD</small></div>
+      <p>Auditoría de tu cuenta, análisis de 3 competidores, cliente ideal, pilares de contenido, tono de comunicación, bio optimizada y plan de los primeros 30 días.</p>
+    </article>
+    <article class="oc">
+      <h3>Identidad visual para redes</h3>
+      <div class="p">220<small>USD</small></div>
+      <p>Paleta, tipografías y plantillas editables de carrusel, stories, portadas de reel y destacadas, en Canva o Figma, para que tu feed se reconozca a primera vista.</p>
+    </article>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="t-ex">
+  <div class="sh"><h2 id="t-ex">Piezas extra</h2><span>USD por unidad · solo para clientes con pack</span></div>
+  <div class="extras">
+    <div class="ex"><span>Reel extra</span><b>22</b></div>
+    <div class="ex"><span>Carrusel extra</span><b>20</b></div>
+    <div class="ex"><span>Story extra</span><b>8</b></div>
+    <div class="ex"><span>Portada de reel</span><b>6</b></div>
+    <div class="ex"><span>Anuncio para campaña paga</span><b>30</b></div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="t-how">
+  <div class="sh"><h2 id="t-how">Cómo trabajamos</h2></div>
+  <div class="how">
+    <div><h4>Material</h4><p>Vos grabás el material crudo de los reels; yo te paso una guía de grabación para que sea simple.</p></div>
+    <div><h4>Entregas</h4><p>El contenido llega por semana, listo para publicar, en una carpeta compartida.</p></div>
+    <div><h4>Pagos</h4><p>Por mes adelantado, en USD por transferencia, Wise o PayPal.</p></div>
+    <div><h4>Plan trimestral</h4><p>Si contratás 3 meses juntos, tenés 10% de descuento en cualquier pack.</p></div>
+    <div><h4>Cambios</h4><p>Las rondas de cambios están incluidas; los cambios adicionales se cotizan aparte.</p></div>
+    <div><h4>Inicio</h4><p>Empezamos con una llamada de 30 minutos y la primera entrega llega en 7 días hábiles.</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <h2>¿Armamos tu <em>contenido</em> del mes?</h2>
+    <div>
+      <a class="btn" href="https://mconstanzamasipino.github.io/portfolio/#projects" target="_blank" rel="noopener">Ver mi portfolio →</a>
+      <small>Respondeme este mensaje y coordinamos la llamada.</small>
+    </div>
+  </div>
+</footer>
+
+</html>
