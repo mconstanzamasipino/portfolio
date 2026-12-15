@@ -550,7 +550,7 @@ section.block{
 .win-bar,.win-dots,.win-name,.win-body{ }
 
 /* education */
-.edu-list{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.edu-list{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
 .edu{
   border:1px solid var(--ink); border-radius:12px; padding:18px 20px;
   background:var(--bg,var(--pink-soft));
@@ -1136,4 +1136,60 @@ section.block{
   .section-head .tail{ display:none; }
   .section-eyebrow{ font-size:32pt; }
   .section-title{ font-size:clamp(32px,10vw,56px); }
+}
+
+/* =================================================================
+   FEED · columnas en movimiento (debajo de Proyectos)
+================================================================= */
+.feed{
+  display:flex; gap:16px; align-items:flex-start;
+  height:min(86vh, 860px); overflow:hidden; position:relative;
+  -webkit-mask-image:linear-gradient(to bottom, transparent 0, #000 9%, #000 91%, transparent 100%);
+          mask-image:linear-gradient(to bottom, transparent 0, #000 9%, #000 91%, transparent 100%);
+}
+.feed-col{ flex:1 1 0; min-width:0; }
+.feed-inner{
+  display:flex; flex-direction:column;
+  animation:feed-up var(--feed-dur, 60s) linear infinite;
+  will-change:transform;
+}
+.feed-col.is-down .feed-inner{ animation-name:feed-down; }
+.feed-col:hover .feed-inner,
+.feed-col:focus-within .feed-inner{ animation-play-state:paused; }
+@keyframes feed-up{ from{ transform:translateY(0); } to{ transform:translateY(-50%); } }
+@keyframes feed-down{ from{ transform:translateY(-50%); } to{ transform:translateY(0); } }
+
+.feed-item{
+  position:relative; margin-bottom:16px; aspect-ratio:var(--ar);
+  border:1px solid var(--ink); border-radius:14px; overflow:hidden;
+  background:var(--studio); cursor:pointer;
+  box-shadow:0 5px 16px rgba(38,68,20,.07);
+  transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s;
+}
+.feed-item img, .feed-item video{
+  position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;
+  transition:transform .6s cubic-bezier(.2,.8,.2,1);
+  -webkit-user-drag:none;
+}
+.feed-item:hover{ transform:scale(1.02); box-shadow:0 16px 34px rgba(38,68,20,.2); z-index:1; }
+.feed-item:hover img, .feed-item:hover video{ transform:scale(1.05); }
+.feed-item:focus-visible{ outline:3px solid var(--accent); outline-offset:3px; }
+.feed-tag{
+  position:absolute; left:10px; bottom:10px; z-index:2;
+  font-family:var(--mono); font-size:10px; font-weight:700; letter-spacing:.6px; text-transform:uppercase;
+  padding:5px 9px; border-radius:6px; background:var(--cream); color:var(--ink); border:1px solid var(--ink);
+  opacity:0; transform:translateY(6px); transition:opacity .25s, transform .25s;
+  pointer-events:none;
+}
+.feed-item:hover .feed-tag, .feed-item:focus-visible .feed-tag{ opacity:1; transform:none; }
+@media (hover:none){ .feed-tag{ opacity:1; transform:none; } }
+
+@media (max-width:700px){
+  .feed{ gap:10px; height:78vh; }
+  .feed-item{ margin-bottom:10px; border-radius:10px; }
+  .feed-tag{ left:6px; bottom:6px; font-size:8px; padding:3px 6px; }
+}
+@media (prefers-reduced-motion:reduce){
+  .feed{ height:auto; -webkit-mask-image:none; mask-image:none; }
+  .feed-inner{ animation:none; }
 }

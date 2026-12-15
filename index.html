@@ -33,7 +33,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="styles.css?v=20261209">
+<link rel="stylesheet" href="styles.css?v=20261215b">
 </head>
 <body data-cursor-on="1">
 
@@ -178,6 +178,11 @@
               <span class="yr">2020 · BACHILLERATO</span>
               <h4 data-i18n="s2-edu-1-t">Economía, Adm. &amp; RRHH</h4>
               <span class="place" data-i18n="s2-edu-1-p">Colegio Las Candelas</span>
+            </div>
+            <div class="edu" style="--bg:#FBD9A8">
+              <span class="yr">2023 · CURSO ONLINE</span>
+              <h4 data-i18n="s2-edu-3-t">Community Manager</h4>
+              <span class="place" data-i18n="s2-edu-3-p">Domestika</span>
             </div>
             <div class="edu" style="--bg:var(--pink-soft)">
               <span class="yr">2025–2028 · EN CURSO</span>
@@ -370,6 +375,15 @@
           <div class="tags"><span class="tag pink">IA</span><span class="tag lime">Manual de Marca</span></div>
         </div>
       </article>
+      <article class="proj" data-project="armonia" data-cursor="VER">
+        <div class="proj-thumb proj-thumb-img" style="--thumb:#151314 url('assets/projects/armonia/portada.jpg') center/cover"></div>
+        <div class="proj-body">
+          <h4>armon.ia</h4>
+          <div class="meta" data-i18n="proj-armonia-meta">2026 · BRANDING · IA</div>
+          <p data-i18n="proj-armonia-desc">Manual de marca para un estudio que crea sistemas de gestión a medida con IA. Logo, isotipo, paleta y tipografía construidos alrededor de una idea: calma que mueve.</p>
+          <div class="tags"><span class="tag pink">Branding</span><span class="tag">Logo</span><span class="tag lime">Manual de Marca</span></div>
+        </div>
+      </article>
       <article class="proj" data-project="david" data-cursor="VER">
         <div class="proj-thumb proj-thumb-img" style="--thumb:#1f4e9b url('assets/projects/david-gracia/feed.jpg') left center/cover"></div>
         <div class="proj-body">
@@ -382,6 +396,11 @@
       </div>
     </div>
     </div>
+  </section>
+
+  <!-- ===== 03b · FEED · columnas en movimiento con piezas de cada proyecto ===== -->
+  <section class="block reveal" id="feed" aria-label="Feed de piezas">
+    <div class="feed" id="feed-grid"></div>
   </section>
 
   <!-- ===== 04 · TESTIMONIOS ===== -->
@@ -580,7 +599,7 @@ ser recordado
   </div>
 </footer>
 
-<script src="app.js?v=20261209b"></script>
+<script src="app.js?v=20261215e"></script>
 <!-- El panel de edición "Tweaks" (tweaks.jsx) ya no se carga en la web publicada:
      cargaba React + Babel (~3 MB) solo para aplicar valores que ya están fijos en styles.css. -->
 

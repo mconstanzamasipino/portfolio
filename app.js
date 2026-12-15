@@ -59,6 +59,7 @@ const I18N = {
     's2-tail':'Education · software<br>interests · experience',
     's2-edu-sub':'— where I learned','s2-edu-1-t':'Economics, Admin &amp; HR','s2-edu-1-p':'Colegio Las Candelas',
     's2-edu-2-t':'BA Graphic &amp; Digital Design','s2-edu-2-p':'Universidad Champagnat',
+    's2-edu-3-t':'Community Manager','s2-edu-3-p':'Domestika',
     's2-sw-sub':'— daily','s2-sw-pop':'✦ I\u2019m always learning new tools. I adapt easily to any software :)',
     's2-int-sub':'— hover ✦',
     'int-1':'Packaging','int-2':'Interactive design','int-3':'Musicals','int-4':'Music','int-5':'US pop culture','int-6':'Crafts','int-7':'Books','int-8':'Guitar &amp; singing','int-9':'Dance','int-10':'Editorial design','int-11':'Branding','int-12':'English B2','int-13':'UX/UI Design',
@@ -112,6 +113,7 @@ const I18N = {
     'proj-teresa-meta':'2024–2025 · SPAIN · PSYCHOLOGY','proj-teresa-desc':'AI-generated animated avatars for the psychologist and author of <strong>Mente Umami</strong>. Characters that illustrate situations and make her carousels more engaging.',
     'proj-alex-meta':'2024–2025 · SPAIN · FITNESS','proj-alex-desc':'Reel covers and carousels for the personal trainer. His content jumped from 1K to 100K+ views, with pieces reaching 144K.',
     'proj-aden-meta':'2026 · BUSINESS SCHOOL · VIDEO ADS','proj-aden-desc':'Video ads and ad graphics for Meta Ads and ChatGPT Ads, with design and motion graphics built to hold attention and lift CTR.',
+    'proj-armonia-meta':'2026 · BRANDING · AI','proj-armonia-desc':'Brand guidelines for a studio that builds custom AI-powered management systems. Logo, symbol, palette and typography built around one idea: calm that moves.',
     'proj-david-meta':'2024–2025 · SPAIN · NUTRITION','proj-david-desc':'Rebranding and full graphics for the integrative women\u2019s nutritionist and his Rompe Los Moldes program, with 100+ success stories. Static posts, carousels and reel covers.'
   }
 };
@@ -292,6 +294,12 @@ const PROJ = {
     deliv_es:['Isologotipo','Logotipo','Isotipo','Manual de marca','Patrón'],
     deliv_en:['Isologo','Logotype','Isotype','Brand guidelines','Pattern'],
     images:['assets/projects/academia/academia-01.jpg','assets/projects/academia/academia-08.jpg','assets/projects/academia/academia-10.jpg','assets/projects/academia/academia-13.jpg','assets/projects/academia/academia-15.jpg','assets/projects/academia/academia-10a.jpg','assets/projects/academia/academia-10b.jpg','assets/projects/academia/academia-02.jpg']},
+  armonia:{file:'armonia.html',client:'BRANDING · IA',name:'armon.ia',
+    desc_es:'<strong>armon.ia</strong> construye sistemas de gestión a medida para empresas que ya funcionan pero crecieron más rápido que su estructura. Diseñé su <strong>manual de marca</strong> partiendo de su manifiesto, <em>calma que mueve</em>: un wordmark geométrico donde la <strong>IA</strong> se destaca en naranja y se convierte en el isotipo, una paleta de negro cálido, blanco hueso, naranja y azul, y un sistema tipográfico en tres niveles. El manual reúne el proceso de construcción del logo, sus versiones, el área segura y las reglas de uso.',
+    desc_en:'<strong>armon.ia</strong> builds custom management systems for companies that already work but grew faster than their structure. I designed its <strong>brand guidelines</strong> starting from its manifesto, <em>calm that moves</em>: a geometric wordmark where the <strong>AI</strong> stands out in orange and becomes the symbol, a palette of warm black, bone white, orange and blue, and a three-level type system. The manual covers the logo construction process, its versions, the clear space and usage rules.',
+    deliv_es:['Manifiesto','Logotipo','Isotipo','Paleta de color','Sistema tipográfico','Manual de marca'],
+    deliv_en:['Manifesto','Logotype','Symbol','Color palette','Type system','Brand guidelines'],
+    images:['assets/projects/armonia/armonia-01.jpg','assets/projects/armonia/armonia-02.jpg','assets/projects/armonia/armonia-03.jpg','assets/projects/armonia/armonia-06.jpg','assets/projects/armonia/armonia-07.jpg','assets/projects/armonia/armonia-08.jpg','assets/projects/armonia/armonia-09.jpg','assets/projects/armonia/armonia-10.jpg']},
   david:{file:'david-gracia.html',client:'NUTRICIÓN · ESPAÑA',name:'David Gracia',
     desc_es:'David Gracia es nutricionista integral especializado en mujeres y creador del programa <strong>Rompe Los Moldes</strong>, con el que acumula más de <strong>100 casos de éxito</strong> de mujeres que aprendieron a comer y perdieron peso para siempre, sin dietas restrictivas. Para él me encargué de toda su gráfica de principio a fin: arranqué con un <strong>rebranding</strong> completo —nueva identidad, paleta azul y naranja y un sistema de plantillas coherente— y a partir de ahí produje sus <strong>estáticos, carruseles y portadas de reel</strong>. El reto era traducir un método educativo (no una dieta más) en piezas que enganchen: titulares con jerarquía clara, destacados en color para guiar la lectura, casos reales de antes y después que generan prueba social, y llamadas a la acción que invitan a comentar y a entrar al programa. Todo pensado para sostener una línea visual reconocible en cada publicación y convertir seguidoras en clientas.',
     desc_en:'David Gracia is an integrative nutritionist specialized in women and creator of the <strong>Rompe Los Moldes</strong> program, with over <strong>100 success stories</strong> of women who learned to eat and lost weight for good, without restrictive diets. I handled his entire graphics output end to end: I started with a full <strong>rebranding</strong> —new identity, a blue-and-orange palette and a consistent template system— and from there produced his <strong>static posts, carousels and reel covers</strong>. The challenge was translating an educational method (not just another diet) into pieces that hook: headlines with clear hierarchy, color highlights guiding the read, real before-and-after cases that build social proof, and calls to action that invite comments and program sign-ups. All designed to hold a recognizable visual line across every post and turn followers into clients.',
@@ -762,6 +770,84 @@ if(fine && hero){
     box.classList.add('scatter');
   });
   box.addEventListener('mouseleave',()=>box.classList.remove('scatter'));
+})();
+
+/* ---------- FEED · columnas que se mueven en sentidos alternos; cada pieza abre su proyecto ---------- */
+(function(){
+  const grid=document.getElementById('feed-grid');
+  if(!grid) return;
+  const F='assets/feed/';
+  // [proyecto, archivo, ancho, alto, esVideo]
+  const ITEMS=[
+    ['mariadelluc','mdl-col',9,16,1], ['viralclip','vc-vocable',4,5], ['alex','alex-azucar',820,1280], ['aden','aden-growth',9,16,1],
+    ['silvia','silvia-c1',4,5], ['teresa','teresa-mente',4,5], ['david','david-noidea',4,5], ['academia','academia-1',16,9],
+    ['aden','aden-placa-1',1,1], ['silvia','silvia-v1',4,5,1], ['mariadelluc','mdl-dia',4,5], ['viralclip','vc-aiapply',4,5],
+    ['david','david-portada',9,16], ['mariadelluc','mdl-tortitas',9,16,1], ['teresa','teresa-atracon',4,5], ['alex','alex-engorda',820,1280],
+    ['aden','aden-bigdata',9,16,1], ['viralclip','vc-revid',4,5], ['mariadelluc','mdl-pres',16,9], ['silvia','silvia-portada',9,16],
+    ['david','david-motivos',4,5], ['teresa','teresa-estoicos',4,5], ['silvia','silvia-v2',4,5,1], ['academia','academia-2',16,9], ['armonia','armonia-01',16,9],
+    ['mariadelluc','mdl-car2',4,5], ['alex','alex-snack',820,1280], ['aden','aden-placa-2',1,1], ['viralclip','vc-odin',4,5],
+    ['mariadelluc','mdl-reel4',9,16,1], ['david','david-estatico',4,5], ['silvia','silvia-c2',4,5], ['aden','aden-capital',9,16,1],
+    ['armonia','armonia-07',16,9], ['armonia','armonia-02',16,9]
+  ];
+  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const nameOf=k=>(PROJ[k]&&PROJ[k].name)||k;
+  let cols=0, vidIO=null;
+
+  function tile(it, hidden){
+    const [k,f,w,h,v]=it;
+    const media = v
+      ? '<video src="'+F+f+'.mp4" poster="'+F+f+'.jpg" muted loop playsinline preload="none"></video>'
+      : '<img src="'+F+f+'.jpg" alt="" loading="lazy" decoding="async">';
+    const a11y = hidden ? ' aria-hidden="true" tabindex="-1"' : ' role="link" tabindex="0" aria-label="'+nameOf(k)+'"';
+    return '<div class="feed-item'+(v?' is-video':'')+'" data-project="'+k+'" data-cursor="VER" style="--ar:'+w+'/'+h+'"'+a11y+'>'
+      + media + '<span class="feed-tag">'+nameOf(k)+'</span></div>';
+  }
+
+  function colCount(){ const w=window.innerWidth; return w>1080?4:(w>700?3:2); }
+
+  function build(){
+    const n=colCount(); if(n===cols) return; cols=n;
+    // reparte cada pieza en la columna más corta para que queden parejas
+    const buckets=Array.from({length:n},()=>({h:0,items:[]}));
+    ITEMS.forEach(it=>{ const b=buckets.reduce((a,c)=>c.h<a.h?c:a); b.items.push(it); b.h+=it[3]/it[2]; });
+    grid.innerHTML=buckets.map((b,i)=>{
+      const once=b.items.map(it=>tile(it,false)).join('');
+      const twice=reduce?'':b.items.map(it=>tile(it,true)).join('');
+      return '<div class="feed-col'+(i%2?' is-down':'')+'"><div class="feed-inner">'+once+twice+'</div></div>';
+    }).join('');
+    if(window.__bindHover) window.__bindHover();
+    setSpeeds(); bindVideos();
+  }
+
+  // misma velocidad en px/s para todas, con una variación leve por columna
+  function setSpeeds(){
+    const base=window.innerWidth>700?26:20;
+    grid.querySelectorAll('.feed-inner').forEach((el,i)=>{
+      const half=el.scrollHeight/2;
+      el.style.setProperty('--feed-dur', (half/(base*(1+(i%3)*0.12))).toFixed(1)+'s');
+    });
+  }
+
+  // los videos solo reproducen mientras se ven
+  function bindVideos(){
+    if(vidIO) vidIO.disconnect();
+    if(reduce) return;
+    vidIO=new IntersectionObserver(ents=>ents.forEach(en=>{
+      const v=en.target;
+      if(en.isIntersecting){ v.muted=true; const p=v.play(); if(p&&p.catch) p.catch(()=>{}); }
+      else v.pause();
+    }),{rootMargin:'80px 0px'});
+    grid.querySelectorAll('video').forEach(v=>{ v.muted=true; vidIO.observe(v); });
+  }
+
+  grid.addEventListener('keydown',e=>{
+    if(e.key!=='Enter' && e.key!==' ') return;
+    const it=e.target.closest('.feed-item'); if(!it) return;
+    e.preventDefault(); openProj(it.getAttribute('data-project'));
+  });
+
+  build();
+  let rt; window.addEventListener('resize',()=>{ clearTimeout(rt); rt=setTimeout(()=>{ const before=cols; build(); if(before===cols) setSpeeds(); },200); });
 })();
 
 })();
