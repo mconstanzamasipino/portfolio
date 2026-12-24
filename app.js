@@ -40,6 +40,9 @@ if(fine){
 const I18N = {
   en:{
     'eb-1':'About me',
+    'feed-head':'Content that <span class="mark">stops the scroll</span> and makes your brand recognizable.',
+    'fact-1':'completed projects','fact-2':'countries with clients','fact-3-n':'3 years','fact-3':'designing for brands and agencies',
+    'tape-r1':'Graphic design','tape-r2':'Reels','tape-r3':'Carousels','tape-r4':'Motion graphics','tape-r5':'Landing pages','tape-r6':'Branding',
     'eb-2':'Tech sheet',
     'eb-3':'Projects',
     'eb-4':'Testimonials',
@@ -50,11 +53,10 @@ const I18N = {
     'hero-sub':'open a folder or scroll',
     's1-title':'ABOUT M<span class="o">E</span>',
     's1-tail':'Graphic &amp; digital designer<br>Mendoza, Argentina',
-    's1-p1':'<strong>Hi! I\u2019m María Constanza Masi Pino</strong>, a graphic and digital designer based in Mendoza, Argentina. My work lives at the intersection of visual creativity, digital content and strategic design, driven by a mix of real agency experience, personal projects and a constant pursuit of growth.',
-    's1-p2':'I worked remotely for digital marketing agencies like <strong>La Ofitcina</strong> and <strong>Viralclip.io</strong>, and independently for clients across very different industries: real estate, athletes, coaches and more. Agencies taught me to work at pace and meet deadlines without sacrificing quality; freelancing taught me to listen to the client and translate their vision into concrete pieces. Together they gave me something no classroom can replace: the ability to adapt, solve and create under real pressure. I also bring AI tools into my creative process to optimize time and expand possibilities.',
+    's1-p1':'<strong>Hi! I\u2019m María Constanza Masi Pino</strong>, a graphic and digital designer based in Mendoza, Argentina. My work lives at the intersection of visual creativity, digital content and strategic design, with artificial intelligence built into the creative process and a designer\u2019s judgment in charge.',
+    's1-p2':'Today I\u2019m a graphic designer on the Growth team at <strong>ADEN International Business School</strong>, where I create ads, videos and landing pages for its campaigns, and I work with the marketing team at <strong>Miami Dade Bar</strong>. Before that I worked with agencies like <strong>La Ofitcina</strong> and <strong>Viralclip.io</strong>, and I still work independently with clients across very different industries: real estate, athletes, coaches and more. Agencies taught me to work at pace and meet deadlines without sacrificing quality; freelancing taught me to listen to the client and translate their vision into concrete pieces.',
     's1-p3':'I\u2019m currently studying a <strong>Bachelor\u2019s in Graphic &amp; Digital Design</strong> at Universidad Champagnat, adding theory to what I built in practice over three years. When I\u2019m not designing, I explore visual trends, travel to discover new expressions of creativity, sing old songs on stage and watch the musicals I love.',
-    's1-p4':'My portfolio balances creative experimentation with brand-driven design. I move comfortably between branding and visual identity, digital content and motion, adapting each piece to its format, channel and the essence of every project. I also bring AI tools into my creative process to optimize time and expand possibilities.',
-    's1-p5':'I\u2019m currently studying a <strong>Bachelor\u2019s in Graphic &amp; Digital Design</strong> at Universidad Champagnat, adding theory to what I built in practice over three years. When I\u2019m not designing, I explore visual trends, travel to discover new expressions of creativity, sing old songs on stage and watch the musicals I love.',
+    's1-p4':'I use <strong>AI at different stages of the creative process</strong>: to explore ideas, generate images, video and voices, and test more directions in less time. The <strong>judgment is mine</strong>: I define the concept, choose what works and what gets discarded, and refine composition, typography, color and rhythm until the piece fits the brand and its goal.',
     's2-title':'TECH SH<span class="o">E</span>ET',
     's2-tail':'Education · software<br>interests · experience',
     's2-edu-sub':'— where I learned','s2-edu-1-t':'Economics, Admin &amp; HR','s2-edu-1-p':'Colegio Las Candelas',
@@ -84,7 +86,7 @@ const I18N = {
     't-3':'Coming soon — real testimonials from my clients will go here.','t-3-name':'Your testimonial','t-soon':'coming soon ✦',
     't-4':'Coming soon — real testimonials from my clients will go here.','t-4-name':'Your testimonial','t-soon2':'coming soon ✦',
     's5-title':'LET\u2019S T<span class="o">A</span>LK','s5-tail':'Available<br>for projects',
-    's5-intro':'Got a project? Want to work with me? Or just say hi? I\u2019m available here:',
+    'ask-wa':'Send on WhatsApp','ask-mail':'Send by email',
     'm-overview':'Overview','m-deliv':'Deliverables','m-hint':'static grid · replace with your screenshots',
     'footer':'portfolio 2026 · chacras de coria · argentina',
     'hero-portfolio':'Portfolio','hero-name':'María Constanza Masi Pino',
@@ -101,10 +103,11 @@ const I18N = {
     't7':'Always amazing to do business with Maria. Highly recommend.',
     'foot-copy':'© 2026 María Constanza Masi Pino — All rights reserved',
     'foot-back':'↑ back to top',
+    'foot-wa':'Tell me about your project','foot-alt':'or write to',
     'notif-s':'Tap here to see my work ↓',
     'book-note':'This month’s read','book-title':'How to Use Graphic Design','book-author':'by Michael Bierut',
     'logos-label':'— brands &amp; clients who trusted me —',
-    'foot-tag':'Let’s design something that connects<br>with the people you want to reach.',
+    'foot-tag':'Let’s design something that connects with the people you want to reach.',
     'proj-5-t':'AcademIA Fixer','proj-5-meta':'2025 · ANDORRA · AI','proj-5-desc':'Visual identity for the first Spanish-speaking academy in AI process optimization and automation. A futuristic style built to stand out from international competitors.',
     'proj-6-t':'Project 06','proj-6-meta':'COMING SOON','proj-6-desc':'Send me the title, description and photos of this project and I’ll complete it.',
     'proj-7-t':'Project 07','proj-7-meta':'COMING SOON','proj-7-desc':'Send me the title, description and photos of this project and I’ll complete it.',
@@ -112,7 +115,7 @@ const I18N = {
     'proj-silvia-meta':'2025 · ANDORRA · MARKETING','proj-silvia-desc':'Reel covers, posts and carousels for Silvia, CEO of La Ofitcina. A clean yet eye-catching feed to win clients — and my first approach to using AI to generate clones of the client.',
     'proj-teresa-meta':'2024–2025 · SPAIN · PSYCHOLOGY','proj-teresa-desc':'AI-generated animated avatars for the psychologist and author of <strong>Mente Umami</strong>. Characters that illustrate situations and make her carousels more engaging.',
     'proj-alex-meta':'2024–2025 · SPAIN · FITNESS','proj-alex-desc':'Reel covers and carousels for the personal trainer. His content jumped from 1K to 100K+ views, with pieces reaching 144K.',
-    'proj-aden-meta':'2026 · BUSINESS SCHOOL · VIDEO ADS','proj-aden-desc':'Video ads and ad graphics for Meta Ads and ChatGPT Ads, with design and motion graphics built to hold attention and lift CTR.',
+    'proj-aden-meta':'2026 · BUSINESS SCHOOL · ADS & LANDINGS','proj-aden-desc':'Video ads and ad graphics for Meta Ads and ChatGPT Ads, with design and motion graphics built to hold attention and lift CTR.',
     'proj-armonia-meta':'2026 · BRANDING · AI','proj-armonia-desc':'Brand guidelines for a studio that builds custom AI-powered management systems. Logo, symbol, palette and typography built around one idea: calm that moves.',
     'proj-david-meta':'2024–2025 · SPAIN · NUTRITION','proj-david-desc':'Rebranding and full graphics for the integrative women\u2019s nutritionist and his Rompe Los Moldes program, with 100+ success stories. Static posts, carousels and reel covers.'
   }
@@ -133,7 +136,16 @@ function setLang(l){
   document.documentElement.lang=l;
   document.querySelectorAll('#lang button').forEach(b=>b.classList.toggle('active', b.dataset.lang===l));
   localStorage.setItem('mc_lang', l);
+  moveSeg();
+  if(window.__feedLang) window.__feedLang();
+  if(window.__askLang) window.__askLang();
 }
+// la pastilla del idioma se desliza hasta el botón activo
+function moveSeg(){
+  const t=document.getElementById('lang'), b=t.querySelector('button.active'); if(!b) return;
+  [['--sx',b.offsetLeft],['--sy',b.offsetTop],['--sw',b.offsetWidth],['--sh',b.offsetHeight]].forEach(([k,v])=>t.style.setProperty(k,v+'px'));
+}
+window.addEventListener('load',moveSeg); window.addEventListener('resize',moveSeg);
 document.getElementById('lang').addEventListener('click', e=>{
   const b=e.target.closest('button'); if(!b) return; setLang(b.dataset.lang);
 });
@@ -146,7 +158,7 @@ const io = new IntersectionObserver((ents)=>{
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
 // pop individual items in, staggered by their position within their group
-const POP_SEL = '.edu, .sw, .chip, .exp-row, .testim, .contact, .fblock-int, .fblock-play, .about-card, .playlist';
+const POP_SEL = '.section-head, .facts > div, .edu, .sw, .chip, .testim, .contact, .fblock-int, .fblock-play, .about-card, .playlist, .ask';
 const popEls = [...document.querySelectorAll(POP_SEL)];
 popEls.forEach(el=>el.classList.add('pop'));
 const popIO = new IntersectionObserver((ents)=>{
@@ -159,17 +171,46 @@ const popIO = new IntersectionObserver((ents)=>{
     el.style.setProperty('--pop-d', Math.min(idx*55, 440) + 'ms');
     el.classList.add('in');
     popIO.unobserve(el);
+    // al terminar la entrada se sueltan las clases: así el hover responde sin demora
+    setTimeout(()=>el.classList.remove('pop','in'), Math.min(idx*55,440)+1000);
   });
 },{threshold:.12, rootMargin:'0px 0px -6% 0px'});
 popEls.forEach(el=>popIO.observe(el));
 
+/* ---------- APERTURAS iOS · cada pieza crece desde donde se tocó y vuelve a su lugar ---------- */
+const calmUI=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const css=getComputedStyle(document.documentElement);
+const EASE=n=>css.getPropertyValue(n).trim();
+function play(el,frames,ms,ease){
+  try{ return el.animate(frames,{duration:ms,easing:ease,fill:'both'}); }
+  catch(_){ return el.animate(frames,{duration:ms,easing:'cubic-bezier(.22,1,.36,1)',fill:'both'}); }
+}
+const seen=el=>{ if(!el||!el.isConnected) return null; const r=el.getBoundingClientRect(); return r.width&&r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth ? r : null; };
+let tapped=null; // último elemento tocado: de ahí nace la apertura
+document.addEventListener('click',e=>{ tapped=e.target.closest('[data-project],[data-video],[data-slides],img'); },true);
+// fotos y videos: escala uniforme desde la miniatura
+function growFrame(el,from){
+  const r=seen(from), t=el.getBoundingClientRect();
+  if(!r||!t.width) return {transform:'scale(.9)',opacity:0};
+  return {transform:'translate('+(r.left+r.width/2-t.left-t.width/2)+'px,'+(r.top+r.height/2-t.top-t.height/2)+'px) scale('+(r.width/t.width)+')',opacity:.2};
+}
+function grow(el,from){ if(calmUI) return; el.getAnimations().forEach(a=>a.cancel()); const a=play(el,[growFrame(el,from),{opacity:1,offset:.25},{transform:'none',opacity:1}],720,EASE('--smooth')); a.finished.then(()=>a.cancel(),()=>{}); }
+function shrink(el,from,box,done){
+  if(calmUI||box._out){ if(!box._out) done(); return; }
+  box._out=true;
+  const a=play(el,[{opacity:1},{...growFrame(el,from),opacity:0}],300,'cubic-bezier(.4,0,.2,1)');
+  const b=play(box,[{backgroundColor:getComputedStyle(box).backgroundColor},{backgroundColor:'rgba(10,8,6,0)'}],300,'ease-out');
+  const end=()=>{ if(!box._out) return; box._out=false; done(); a.cancel(); b.cancel(); };
+  a.finished.then(end,end);
+}
+
 /* ---------- PROJECT MODAL ---------- */
 const PROJ = {
   aden:{file:'aden.html',client:'BUSINESS SCHOOL · ADS',name:'ADEN',
-    desc_es:'Desarrollo los videos para ads y las placas publicitarias de <strong>ADEN</strong> para <strong>Meta Ads</strong> y <strong>ChatGPT Ads</strong>. Cada pieza combina edición, diseño y <strong>motion graphics</strong> pensados para frenar el scroll, retener la atención durante todo el video y generar resultados que impacten en el <strong>CTR</strong>. Integro herramientas de <strong>IA</strong> en el proceso para producir más variantes y testear qué creatividad rinde mejor.',
-    desc_en:'I produce the video ads and ad graphics for <strong>ADEN</strong> on <strong>Meta Ads</strong> and <strong>ChatGPT Ads</strong>. Each piece combines editing, design and <strong>motion graphics</strong> built to stop the scroll, hold attention through the whole video and drive results that move <strong>CTR</strong>. I bring <strong>AI</strong> tools into the process to produce more variants and test which creative performs best.',
-    deliv_es:['Videos para ads','Motion graphics','Edición de video','Placas publicitarias','Meta Ads y ChatGPT Ads'],
-    deliv_en:['Video ads','Motion graphics','Video editing','Ad graphics','Meta Ads & ChatGPT Ads'],
+    desc_es:'Desarrollo los videos para ads y las placas publicitarias de <strong>ADEN</strong> para <strong>Meta Ads</strong> y <strong>ChatGPT Ads</strong>. Cada pieza combina edición, diseño y <strong>motion graphics</strong> pensados para frenar el scroll, retener la atención durante todo el video y generar resultados que impacten en el <strong>CTR</strong>. Integro herramientas de <strong>IA</strong> en el proceso para producir más variantes y testear qué creatividad rinde mejor. También diseño y armo las <strong>landing pages</strong> de sus becas y programas.',
+    desc_en:'I produce the video ads and ad graphics for <strong>ADEN</strong> on <strong>Meta Ads</strong> and <strong>ChatGPT Ads</strong>. Each piece combines editing, design and <strong>motion graphics</strong> built to stop the scroll, hold attention through the whole video and drive results that move <strong>CTR</strong>. I bring <strong>AI</strong> tools into the process to produce more variants and test which creative performs best. I also design and build the <strong>landing pages</strong> for its scholarships and programs.',
+    deliv_es:['Videos para ads','Motion graphics','Edición de video','Placas publicitarias','Landing pages','Meta Ads y ChatGPT Ads'],
+    deliv_en:['Video ads','Motion graphics','Video editing','Ad graphics','Landing pages','Meta Ads & ChatGPT Ads'],
     gallery:{videos:[
       {name:'Growth Marketing', items:[
         {video:'assets/projects/aden/growth-1.mp4'},
@@ -178,13 +219,21 @@ const PROJ = {
       {name:'Big Data', items:[
         {video:'assets/projects/aden/bigdata-1.mp4'}
       ]},
-      {name:'Capital Humano', items:[
-        {video:'assets/projects/aden/capital-humano-1.mp4'}
-      ]},
       {name:'Ciberseguridad', items:[
         {video:'assets/projects/aden/ciberseguridad-1.mp4'},
         {video:'assets/projects/aden/ciberseguridad-2.mp4'}
       ]}
+    ],
+    landings:[
+      {file:'lider-aumentado-diseno', label_es:'Líder Aumentado', label_en:'Líder Aumentado', kind_es:'Decisiones de diseño', kind_en:'Design decisions', full:true},
+      {file:'lider-aumentado-recorrido', label_es:'Líder Aumentado', label_en:'Líder Aumentado', kind_es:'Recorrido', kind_en:'Walkthrough'},
+      {file:'lider-aumentado-recursos', label_es:'Líder Aumentado', label_en:'Líder Aumentado', kind_es:'Recursos gráficos', kind_en:'Graphic assets'},
+      {file:'beca-doctoral-recorrido', label_es:'Beca Doctoral', label_en:'Doctoral Scholarship', kind_es:'Recorrido', kind_en:'Walkthrough'},
+      {file:'beca-doctoral-recursos', label_es:'Beca Doctoral', label_en:'Doctoral Scholarship', kind_es:'Recursos gráficos', kind_en:'Graphic assets'},
+      {file:'ciberseguridad-recorrido', label_es:'Ciberseguridad', label_en:'Cybersecurity', kind_es:'Recorrido', kind_en:'Walkthrough'},
+      {file:'ciberseguridad-recursos', label_es:'Ciberseguridad', label_en:'Cybersecurity', kind_es:'Recursos gráficos', kind_en:'Graphic assets'},
+      {file:'compliance-officer-recorrido', label_es:'Compliance Officer', label_en:'Compliance Officer', kind_es:'Recorrido', kind_en:'Walkthrough'},
+      {file:'compliance-officer-recursos', label_es:'Compliance Officer', label_en:'Compliance Officer', kind_es:'Recursos gráficos', kind_en:'Graphic assets'}
     ],
     placas:[
       {thumb:'assets/projects/aden/placa-bigdata.jpg', label_es:'Big Data & Business Analytics', label_en:'Big Data & Business Analytics'},
@@ -390,6 +439,12 @@ function renderGallery(G){
       h+='</div></div>';
     });
   }
+  if(G.landings && G.landings.length){
+    const en=lang==='en', dir='assets/projects/aden/landings/';
+    h+='<div class="ml-group"><h4>Landing pages</h4><div class="ml-row cols-2">';
+    h+=G.landings.map(r=>'<div class="ml-item'+(r.full?' is-full':'')+'"><div class="ml-reel has-video is-wide" data-video=\''+dir+r.file+'.mp4\' data-cursor="VER"><video class="ml-preview" src="'+dir+r.file+'.mp4" poster="'+dir+r.file+'.jpg" muted playsinline loop preload="none"></video><span class="ml-play"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="rgba(0,0,0,.45)"/><path d="M10 8l6 4-6 4z" fill="#fff"/></svg></span></div><div class="ml-lbl">'+(en?r.label_en:r.label_es)+'<span>'+(en?r.kind_en:r.kind_es)+'</span></div></div>').join('');
+    h+='</div></div>';
+  }
   if(G.placas && G.placas.length){
     h+='<div class="ml-group"><h4>'+(lang==='en'?'Ad graphics':'Placas publicitarias')+'</h4><div class="ml-row cols-3">';
     h+=G.placas.map(r=>{
@@ -431,6 +486,16 @@ function stopPreviews(){
   if(previewIO){ previewIO.disconnect(); previewIO=null; }
   if(shotsEl) shotsEl.querySelectorAll('video.ml-preview').forEach(v=>v.pause());
 }
+/* Mientras un video está ampliado se sueltan las vistas previas, para que no compitan por la carga */
+function parkPreviews(park){
+  if(!shotsEl) return;
+  if(park) stopPreviews();
+  shotsEl.querySelectorAll('video.ml-preview').forEach(v=>{
+    if(park){ if(v.getAttribute('src')){ v.dataset.src=v.getAttribute('src'); v.removeAttribute('src'); v.load(); } }
+    else if(v.dataset.src){ v.src=v.dataset.src; delete v.dataset.src; }
+  });
+  if(!park && overlay.classList.contains('active')) bindPreviews();
+}
 function openProj(key){
   const p=PROJ[key]; if(!p) return;
   curProjName=p.name;
@@ -459,17 +524,59 @@ function openProj(key){
     }
   }
   overlay.classList.add('active');
-  document.body.style.overflow='hidden';
+  overlay.scrollTop=0;
+  document.documentElement.style.overflowY='hidden';
+  openAnim(tapped&&tapped.closest('[data-project]'));
 }
-function closeProj(){
+const modalEl=overlay.querySelector('.modal'), isSheet=()=>innerWidth<=820;
+let modalFrom=null, closing=false;
+// la tarjeta del proyecto se convierte en la ventana (en celular, hoja que sube desde abajo)
+function cardFrame(r,t){
+  const s=r.width/t.width, top=Math.max(0,-t.top);
+  return {transform:'translate('+(r.left-t.left)+'px,'+(r.top-t.top-top*s)+'px) scale('+s+')',
+    clipPath:'inset('+top+'px 0px '+Math.max(0,t.height-top-r.height/s)+'px 0px round '+(16/s)+'px)'};
+}
+const fullFrame=t=>{ const top=Math.max(0,-t.top); return {transform:'none',clipPath:'inset('+top+'px 0px '+Math.max(0,t.height-top-innerHeight)+'px 0px round 18px)'}; };
+const veil=(a,b,ms)=>play(overlay,[{backgroundColor:'rgba(26,20,16,'+a+')',backdropFilter:'blur('+a*18+'px)'},{backgroundColor:'rgba(26,20,16,'+b+')',backdropFilter:'blur('+b*18+'px)'}],ms,'ease-out');
+function openAnim(from){
+  closing=false; modalFrom=from;
+  [modalEl,overlay].forEach(x=>x.getAnimations().forEach(a=>a.cancel()));
+  if(calmUI) return;
+  const t=modalEl.getBoundingClientRect(), r=seen(from), v=veil(0,.55,350);
+  const a=isSheet() ? play(modalEl,[{transform:'translateY('+innerHeight+'px)'},{transform:'none'}],800,EASE('--smooth'))
+    : r ? play(modalEl,[{...cardFrame(r,t),opacity:.3},{opacity:1,offset:.2},{...fullFrame(t),opacity:1}],820,EASE('--smooth'))
+    : play(modalEl,[{transform:'translateY(40px)',opacity:0},{transform:'none',opacity:1}],700,EASE('--smooth'));
+  a.finished.then(()=>{ a.cancel(); v.cancel(); },()=>{});
+}
+function closeProj(dy){
+  if(!overlay.classList.contains('active')||closing) return;
   stopPreviews();
-  overlay.classList.remove('active'); document.body.style.overflow='';
+  const end=()=>{ if(!closing) return; closing=false; overlay.classList.remove('active'); document.documentElement.style.overflowY=''; [modalEl,overlay].forEach(x=>x.getAnimations().forEach(a=>a.cancel())); modalEl.style.transform=''; };
+  closing=true;
+  if(calmUI) return end();
+  const y=typeof dy==='number'?dy:0, t=modalEl.getBoundingClientRect(), r=seen(modalFrom);
+  modalEl.getAnimations().forEach(a=>a.cancel());
+  veil(.55,0,360);
+  const a=isSheet() ? play(modalEl,[{transform:'translateY('+y+'px)'},{transform:'translateY('+(innerHeight+20)+'px)'}],320,'cubic-bezier(.4,0,.6,1)')
+    : r ? play(modalEl,[{...fullFrame(t),opacity:1},{opacity:1,offset:.6},{...cardFrame(r,t),opacity:0}],420,'cubic-bezier(.3,0,.1,1)')
+    : play(modalEl,[{transform:'none',opacity:1},{transform:'translateY(30px)',opacity:0}],260,'ease-in');
+  a.finished.then(end,()=>{});
 }
+// celular: la hoja sigue al dedo y se descarta hacia abajo
+(function(){
+  const bar=modalEl.querySelector('.modal-bar'); let y0=null, dy=0, lastY=0, lastT=0, v=0;
+  bar.addEventListener('pointerdown',e=>{ if(!isSheet()||e.target.closest('button')) return; y0=lastY=e.clientY; lastT=e.timeStamp; dy=v=0; bar.setPointerCapture(e.pointerId); });
+  bar.addEventListener('pointermove',e=>{ if(y0===null) return; const d=e.clientY-y0; dy=d>0?d:d*.15; v=(e.clientY-lastY)/Math.max(1,e.timeStamp-lastT); lastY=e.clientY; lastT=e.timeStamp; modalEl.style.transform='translateY('+dy+'px)'; });
+  const up=()=>{ if(y0===null) return; y0=null;
+    if(dy>140||(v>.6&&dy>20)) return closeProj(dy);
+    modalEl.style.transform=''; if(!calmUI){ const a=play(modalEl,[{transform:'translateY('+dy+'px)'},{transform:'none'}],600,EASE('--snappy')); a.finished.then(()=>a.cancel(),()=>{}); } };
+  bar.addEventListener('pointerup',up); bar.addEventListener('pointercancel',up);
+})();
 document.addEventListener('click', e=>{
   const card = e.target.closest('[data-project]');
   if(card) openProj(card.getAttribute('data-project'));
 });
-document.getElementById('m-close').addEventListener('click', closeProj);
+document.getElementById('m-close').addEventListener('click', ()=>closeProj());
 overlay.addEventListener('click', e=>{ if(e.target===overlay) closeProj(); });
 window.addEventListener('keydown', e=>{ if(e.key==='Escape' && !document.getElementById('lightbox').classList.contains('active') && !document.getElementById('vlb').classList.contains('active')) closeProj(); });
 
@@ -481,8 +588,10 @@ const lbStrip=document.getElementById('lb-strip');
 let lbList=[], lbIdx=0;
 const lbVideo=document.getElementById('lb-video');
 function lbIsVid(x){ return /\.mp4(\?|#|$)/i.test(x); }
+let lbFrom=null, lbStart=0;
 function openLb(i){
-  if(!lbList.length) return;
+  if(!lbList.length||lb._out) return;
+  const was=lb.classList.contains('active'), dir=i-lbIdx;
   lbIdx=(i+lbList.length)%lbList.length;
   const src=lbList[lbIdx];
   if(lbIsVid(src)){
@@ -493,6 +602,9 @@ function openLb(i){
     lbImg.style.display=''; lbImg.src=src;
   }
   lb.classList.add('active'); lb.setAttribute('aria-hidden','false');
+  const pic=lbIsVid(src)?lbVideo:lbImg;
+  if(!was){ lbFrom=tapped; lbStart=lbIdx; const go=()=>grow(pic,lbFrom); pic===lbImg&&!lbImg.complete ? lbImg.addEventListener('load',go,{once:true}) : go(); }
+  else if(dir&&!calmUI){ pic.getAnimations().forEach(a=>a.cancel()); const a=play(pic,[{transform:'translateX('+(dir>0?1:-1)*innerWidth*.35+'px)',opacity:0},{transform:'none',opacity:1}],620,EASE('--smooth')); a.finished.then(()=>a.cancel(),()=>{}); }
   const multi=lbList.length>1;
   if(lbCount){ lbCount.style.display=multi?'block':'none'; lbCount.textContent=(lbIdx+1)+' / '+lbList.length; }
   document.querySelectorAll('.lb-nav').forEach(b=>{ b.style.display=multi?'':'none'; });
@@ -511,23 +623,44 @@ function openLb(i){
     }
   }
 }
-function closeLb(){ lb.classList.remove('active'); lb.setAttribute('aria-hidden','true'); lbImg.removeAttribute('src'); if(lbVideo){ lbVideo.pause(); lbVideo.removeAttribute('src'); lbVideo.style.display='none'; } }
+function closeLb(){ shrink(lbImg.style.display==='none'?lbVideo:lbImg, lbIdx===lbStart?lbFrom:null, lb, endLb); }
+function endLb(){ lb.classList.remove('active'); lb.setAttribute('aria-hidden','true'); lbImg.removeAttribute('src'); if(lbVideo){ lbVideo.pause(); lbVideo.removeAttribute('src'); lbVideo.style.display='none'; } }
+
+// como en Fotos: deslizar a los lados pasa de imagen, hacia abajo cierra
+(function(){
+  let p=null;
+  lbImg.addEventListener('pointerdown',e=>{ p={x:e.clientX,y:e.clientY,dx:0,dy:0}; lbImg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  lbImg.addEventListener('pointermove',e=>{ if(!p) return; p.dx=e.clientX-p.x; p.dy=e.clientY-p.y;
+    const side=Math.abs(p.dx)>Math.abs(p.dy);
+    lbImg.style.transform=side?'translateX('+p.dx*(lbList.length>1?1:.2)+'px)':'translateY('+(p.dy>0?p.dy:p.dy*.15)+'px) scale('+(1-Math.max(0,p.dy)/1600)+')'; });
+  const up=()=>{ if(!p) return; const q=p, back=lbImg.style.transform||'none'; p=null; lbImg.style.transform='';
+    const side=Math.abs(q.dx)>Math.abs(q.dy);
+    if(side&&Math.abs(q.dx)>70&&lbList.length>1) return openLb(lbIdx+(q.dx<0?1:-1));
+    if(!side&&q.dy>110) return closeLb();
+    if(back!=='none'&&!calmUI){ const a=play(lbImg,[{transform:back},{transform:'none'}],550,EASE('--snappy')); a.finished.then(()=>a.cancel(),()=>{}); } };
+  lbImg.addEventListener('pointerup',up); lbImg.addEventListener('pointercancel',up);
+})();
 
 /* ---------- VIDEO LIGHTBOX · reels en reproducción ---------- */
 const vlb=document.getElementById('vlb');
 const vlbVideo=document.getElementById('vlb-video');
+let vlbFrom=null;
 function openVlb(src){
-  if(!vlb||!vlbVideo||!src) return;
+  if(!vlb||!vlbVideo||!src||vlb._out) return;
+  vlbFrom=tapped;
+  parkPreviews(true);
   vlbVideo.src=src;
   vlb.classList.add('active'); vlb.setAttribute('aria-hidden','false');
-  document.body.style.overflow='hidden';
+  document.documentElement.style.overflowY='hidden';
   const p=vlbVideo.play(); if(p&&p.catch) p.catch(()=>{});
+  grow(vlbVideo,vlbFrom);
 }
-function closeVlb(){
-  if(!vlb||!vlbVideo) return;
+function closeVlb(){ if(vlb&&vlbVideo) shrink(vlbVideo,vlbFrom,vlb,endVlb); }
+function endVlb(){
   vlbVideo.pause(); vlbVideo.removeAttribute('src'); vlbVideo.load();
   vlb.classList.remove('active'); vlb.setAttribute('aria-hidden','true');
-  if(!overlay.classList.contains('active')) document.body.style.overflow='';
+  parkPreviews(false);
+  if(!overlay.classList.contains('active')) document.documentElement.style.overflowY='';
 }
 if(vlb){
   document.getElementById('vlb-x').addEventListener('click', closeVlb);
@@ -537,7 +670,7 @@ if(vlb){
 if(shotsEl){
   shotsEl.addEventListener('click', e=>{
     const reel=e.target.closest('[data-video]');
-    if(reel){ openVlb(reel.getAttribute('data-video')); return; }
+    if(reel){ vlb.classList.toggle('is-wide', reel.classList.contains('is-wide')); openVlb(reel.getAttribute('data-video')); return; }
     const port=e.target.closest('.ml-portada');
     if(port){
       const imgs=[...shotsEl.querySelectorAll('.ml-portada img')];
@@ -591,6 +724,94 @@ window.addEventListener('keydown', e=>{
   if(e.key==='ArrowRight') openLb(lbIdx+1);
 });
 
+/* ---------- MEJORAS POR SECCIÓN (titular que se pinta, dock, marquesinas con velocidad, imán, pie) ---------- */
+(function(){
+  const calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const head=document.querySelector('.fill-head');
+
+  // feed: el titular se pinta a medida que se baja · marcas y cintas: aceleran con la velocidad del scroll
+  if(!calm){
+    const tracks=[...document.querySelectorAll('.logo-track,.tape-track')];
+    let last=window.scrollY, rate=1, run=false;
+    const stairs=document.querySelector('.stairs'), cover=document.querySelector('.hero');
+    const bars=stairs?[...stairs.children]:[];
+    const ease=(t,o)=>{ t=Math.max(0,Math.min(1,t)); return o ? 1-Math.pow(1-t,3) : t*t*(3-2*t); };
+    let prog=-1;
+    // escalera: de 0 a .5 tapa la portada, de .54 a 1 se desarma; devuelve true mientras le falte asentarse
+    const climb=()=>{
+      if(!stairs) return false;
+      const vh=window.innerHeight, start=Math.max(0,cover.offsetHeight-vh);
+      const goal=Math.max(0,Math.min(1,(window.scrollY-start)/(vh*1.8)));
+      prog = prog<0 || Math.abs(goal-prog)<.0008 ? goal : prog+(goal-prog)*.22;
+      const vis=bars.filter(b=>b.offsetWidth), k=11/Math.max(1,vis.length-1);
+      vis.forEach((b,c)=>{ c*=k;
+        const up=ease((prog-c*.018)/.3,true), out=ease((prog-.54-c*.022)/.218,false);
+        b.style.transform='translate3d(0,'+(132*(1-up)-132*out).toFixed(2)+'vh,0)';
+      });
+      stairs.style.visibility = prog>0&&prog<1 ? 'visible' : 'hidden';
+      cover.style.setProperty('--pin',-start+'px'); // si la portada es más alta que la pantalla, se fija por su borde inferior
+      cover.classList.toggle('is-gone',prog>=.52);
+      return prog!==goal;
+    };
+    const paint=()=>{
+      if(!head) return;
+      const r=head.getBoundingClientRect(), vh=window.innerHeight;
+      // primero se pinta el texto y después el marcador, cuando la escalera ya lo dejó a la vista
+      const span=(from,to)=>(Math.max(0,Math.min(1,(vh*from-r.top)/(vh*(from-to))))*100).toFixed(1)+'%';
+      head.style.setProperty('--fill',span(.62,.36));
+      head.style.setProperty('--mark',span(.36,.1));
+    };
+    const step=()=>{
+      const y=window.scrollY, v=Math.abs(y-last); last=y;
+      rate+=(1+Math.min(5,v*.12)-rate)*.12;
+      tracks.forEach(t=>t.getAnimations().forEach(a=>{ a.playbackRate=rate; }));
+      paint();
+      const busy=climb();
+      if(v>0 || rate>1.02 || busy) requestAnimationFrame(step); else run=false;
+    };
+    window.addEventListener('scroll',()=>{ if(!run){ run=true; requestAnimationFrame(step); } },{passive:true});
+    window.addEventListener('resize',()=>{ paint(); climb(); }); paint(); climb();
+  }
+
+  // la portada queda fija: «volver arriba» tiene que ir al comienzo de la página
+  document.querySelectorAll('a[href="#top"]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); window.scrollTo({top:0,behavior:calm?'auto':'smooth'}); }));
+
+  if(!fine || calm) return;
+
+  // software: los íconos crecen según la cercanía del cursor
+  const band=document.querySelector('.sw-band');
+  if(band){
+    const sw=[...band.querySelectorAll('.sw')];
+    band.addEventListener('mousemove',e=>{
+      const b=band.getBoundingClientRect();
+      sw.forEach(s=>{
+        const d=Math.hypot(e.clientX-b.left-s.offsetLeft-s.offsetWidth/2, e.clientY-b.top-s.offsetTop-s.offsetHeight/2);
+        s.style.scale=(1+.32*Math.max(0,1-d/130)).toFixed(3);
+      });
+    });
+    band.addEventListener('mouseleave',()=>sw.forEach(s=>{ s.style.scale=''; }));
+  }
+
+  // contacto: las tarjetas se inclinan hacia el cursor como un imán
+  document.querySelectorAll('.contact').forEach(c=>{
+    c.addEventListener('mousemove',e=>{
+      const r=c.getBoundingClientRect();
+      c.style.translate=((e.clientX-r.left-r.width/2)*.05).toFixed(1)+'px '+((e.clientY-r.top-r.height/2)*.08).toFixed(1)+'px';
+    });
+    c.addEventListener('mouseleave',()=>{ c.style.translate=''; });
+  });
+})();
+
+/* ---------- FOIL holográfico en las tarjetas de proyecto · sigue al cursor ---------- */
+if(fine && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  document.addEventListener('mousemove',e=>{
+    const c=e.target.closest && e.target.closest('.proj'); if(!c) return;
+    const r=c.getBoundingClientRect(), x=(e.clientX-r.left)/r.width, y=(e.clientY-r.top)/r.height;
+    c.style.setProperty('--hx',(x*100).toFixed(1)+'%'); c.style.setProperty('--hy',(y*100).toFixed(1)+'%');
+    c.style.setProperty('--rx',((.5-y)*7).toFixed(2)+'deg'); c.style.setProperty('--ry',((x-.5)*9).toFixed(2)+'deg');
+  },{passive:true});
+}
+
 /* ---------- FOLDER TILT (subtle parallax in hero) ---------- */
 const hero=document.querySelector('.hero');
 if(fine && hero){
@@ -632,119 +853,140 @@ if(fine && hero){
   });
 })();
 
-/* ---------- PROYECTOS · carrusel en movimiento + arrastrable ----------
-   Los proyectos se desplazan en bucle continuo; al posar el cursor se
-   frena, y manteniendo el clic se puede arrastrar hasta el proyecto
-   que la persona quiera (drag-to-scroll). */
+/* ---------- PROYECTOS · la sección queda fija y el scroll recorre todos los proyectos ----------
+   La página recién sigue de largo cuando pasó el último. Las flechas y el
+   arrastre mueven el mismo scroll, así nunca se desincronizan. */
 (function(){
-  const carousel=document.querySelector('.proj-carousel');
-  const track=document.getElementById('proj-track');
-  if(!carousel || !track) return;
-  const originals=[...track.children];
-  if(originals.length>1){
-    // duplicamos el set para un loop perfecto
-    originals.forEach(card=>{
-      const c=card.cloneNode(true);
-      c.setAttribute('aria-hidden','true');
-      c.removeAttribute('data-comment-anchor');
-      c.querySelectorAll('[data-comment-anchor]').forEach(n=>n.removeAttribute('data-comment-anchor'));
-      track.appendChild(c);
-    });
+  const stage=document.querySelector('.proj-stage'), pin=document.querySelector('.proj-pin');
+  const carousel=document.querySelector('.proj-carousel'), track=document.getElementById('proj-track');
+  if(!stage || !carousel || !track) return;
+  const cards=[...track.children], prev=pin.querySelector('.proj-arrow-prev'), next=pin.querySelector('.proj-arrow-next');
+  const num=pin.querySelector('.proj-num'), bar=pin.querySelector('.proj-bar i');
+  const stepW=()=>cards[1].offsetLeft-cards[0].offsetLeft;
+
+  // con movimiento reducido no se fija nada: carrusel común con scroll horizontal
+  if(calmUI){
+    prev.addEventListener('click',()=>carousel.scrollBy({left:-stepW()}));
+    next.addEventListener('click',()=>carousel.scrollBy({left:stepW()}));
+    return;
   }
+  stage.classList.add('is-pinned');
 
-  let half=0;
-  const measure=()=>{ half=track.scrollWidth/2; };
-  measure();
-  window.addEventListener('resize', measure);
-  if(window.ResizeObserver){ new ResizeObserver(measure).observe(track); }
-
-  const isTouchDevice = ()=> window.matchMedia('(hover:none)').matches;
-
-  const SPEED=0.5;
-  const DRAG_THRESHOLD=6;
-  let pressing=false, dragging=false, moved=0;
-  let startX=0, startScroll=0, pointerId=null;
-  let pos = carousel.scrollLeft;
-
-  const norm=v=>{ if(half<=0) return v; v%=half; if(v<0) v+=half; return v; };
-
-  // flechas: desplazan una tarjeta con una animación suave
-  let glide=null; // {from,to,t0}
-  const GLIDE_MS=480;
-  function go(dir){
-    const card=track.children[0];
-    const step=card ? card.getBoundingClientRect().width + parseFloat(getComputedStyle(card).marginRight||0) : 384;
-    const from = glide ? glide.to : carousel.scrollLeft;
-    glide={from, to:from+dir*step, t0:performance.now()};
+  const RATE=1.15; // px de scroll por cada px que se corren las tarjetas
+  let travel=0, top=0, start=0, hold=0, pos=-1, running=false, lastW=0;
+  function measure(){
+    const vh=window.innerHeight, last=cards[cards.length-1];
+    travel=Math.max(0,last.offsetLeft+last.offsetWidth-carousel.clientWidth);
+    hold=vh*.14; // respiro antes de arrancar y después del último
+    top=Math.round((vh-pin.offsetHeight)/2); if(top<0) top=vh-pin.offsetHeight;
+    pin.style.top=top+'px';
+    stage.style.height=Math.round(pin.offsetHeight+travel*RATE+hold*2)+'px';
+    lastW=window.innerWidth; wake();
   }
-  const wrap=carousel.parentElement;
-  wrap.querySelector('.proj-arrow-prev')?.addEventListener('click',()=>go(-1));
-  wrap.querySelector('.proj-arrow-next')?.addEventListener('click',()=>go(1));
-
-  function tick(){
-    if(glide){
-      const t=Math.min(1,(performance.now()-glide.t0)/GLIDE_MS);
-      const e=1-Math.pow(1-t,3);
-      pos = norm(glide.from + (glide.to-glide.from)*e);
-      carousel.scrollLeft = pos;
-      if(t>=1) glide=null;
-    }
-    // en touch el browser maneja el scroll nativo; solo auto-avanzamos en desktop
-    else if(!isTouchDevice() && !pressing && !carousel.querySelector('.proj:hover')){
-      pos = norm(pos + SPEED);
-      carousel.scrollLeft = pos;
-    }
-    requestAnimationFrame(tick);
+  const scrollFor=x=>stage.getBoundingClientRect().top+window.scrollY-top+hold+x*RATE;
+  const goal=()=>Math.max(0,Math.min(travel,(top-stage.getBoundingClientRect().top-hold)/RATE));
+  function draw(){
+    track.style.transform='translate3d('+(-pos).toFixed(2)+'px,0,0)';
+    const p=travel?pos/travel:1, seen=Math.min(cards.length,Math.max(1,Math.floor((pos+carousel.clientWidth+30)/stepW())));
+    num.textContent=seen+' / '+cards.length;
+    bar.style.transform='scaleX('+(seen>=cards.length&&p>.995?1:(carousel.clientWidth+pos)/(carousel.clientWidth+travel)).toFixed(4)+')';
+    carousel.style.setProperty('--fl',(1-Math.min(1,pos/60)).toFixed(2));
+    carousel.style.setProperty('--fr',(1-Math.min(1,(travel-pos)/60)).toFixed(2));
+    prev.disabled=pos<2; next.disabled=pos>travel-2;
   }
-  requestAnimationFrame(tick);
+  let tPrev=0;
+  function loop(t){
+    const g=goal(), k=1-Math.exp(-Math.min(400,Math.max(8,t-tPrev))/65); tPrev=t; // mismo ritmo con cualquier tasa de cuadros
+    pos = pos<0 || pressing || Math.abs(g-pos)<.3 ? g : pos+(g-pos)*k;
+    draw();
+    if(pos!==g) requestAnimationFrame(loop); else running=false;
+  }
+  function wake(){ if(!running){ running=true; tPrev=performance.now(); requestAnimationFrame(loop); } }
 
-  // drag con pointer events (solo desktop — en touch el browser maneja pan-x nativo)
-  carousel.addEventListener('pointerdown', e=>{
-    if(isTouchDevice()) return;
-    if(e.button!==undefined && e.button!==0) return;
-    pressing=true; dragging=false; moved=0;
-    pos=carousel.scrollLeft; startX=e.clientX; startScroll=pos;
-    pointerId=e.pointerId;
+  const go=dir=>{
+    const w=stepW(), k=Math.round(goal()/w)+dir;
+    window.scrollTo({top:scrollFor(Math.max(0,Math.min(travel,k*w))),behavior:'smooth'});
+  };
+  prev.addEventListener('click',()=>go(-1));
+  next.addEventListener('click',()=>go(1));
+
+  // arrastre lateral (mouse y dedo): el scroll vertical del dedo lo sigue manejando el navegador
+  let pressing=false, dragging=false, moved=0, x0=0, y0=0, vx=0, px=0, pt=0, id=null;
+  carousel.addEventListener('pointerdown',e=>{
+    if(e.button) return;
+    pressing=true; dragging=false; moved=0; vx=0; x0=px=e.clientX; pt=e.timeStamp; id=e.pointerId;
+    y0=goal();
     document.body.classList.add('cur-grab');
   });
-  carousel.addEventListener('pointermove', e=>{
-    if(isTouchDevice() || !pressing) return;
-    const dx=e.clientX-startX;
-    if(Math.abs(dx)>moved) moved=Math.abs(dx);
-    if(!dragging && moved>DRAG_THRESHOLD){
-      dragging=true;
-      try{ carousel.setPointerCapture(pointerId); }catch(_){}
-      carousel.classList.add('dragging');
-    }
-    if(!dragging) return;
-    pos = norm(startScroll - dx);
-    carousel.scrollLeft = pos;
-    if(pos<=1 || pos>=half-1){ startX=e.clientX; startScroll=pos; }
-  });
-  function endDrag(){
+  carousel.addEventListener('pointermove',e=>{
     if(!pressing) return;
-    pressing=false;
-    if(dragging){
-      dragging=false;
-      carousel.classList.remove('dragging');
-      try{ carousel.releasePointerCapture(pointerId); }catch(_){}
-    }
-    document.body.classList.remove('cur-grab');
+    const dx=e.clientX-x0; moved=Math.max(moved,Math.abs(dx));
+    if(!dragging && moved>6){ dragging=true; try{ carousel.setPointerCapture(id); }catch(_){} carousel.classList.add('dragging'); }
+    if(!dragging) return;
+    vx=.6*vx+.4*(px-e.clientX)/Math.max(1,e.timeStamp-pt); px=e.clientX; pt=e.timeStamp;
+    window.scrollTo({top:scrollFor(Math.max(0,Math.min(travel,y0-dx))),behavior:'instant'});
+  });
+  function end(){
+    if(!pressing) return;
+    pressing=false; document.body.classList.remove('cur-grab');
+    if(!dragging) return;
+    dragging=false; carousel.classList.remove('dragging');
+    try{ carousel.releasePointerCapture(id); }catch(_){}
+    if(Math.abs(vx)>.15 && performance.now()-pt<90) window.scrollTo({top:scrollFor(Math.max(0,Math.min(travel,goal()+vx*320))),behavior:'smooth'});
   }
-  carousel.addEventListener('pointerup', endDrag);
-  carousel.addEventListener('pointercancel', endDrag);
-  window.addEventListener('pointerup', endDrag);
-  window.addEventListener('pointercancel', endDrag);
-
+  ['pointerup','pointercancel'].forEach(t=>window.addEventListener(t,end));
   // si fue un arrastre, no abrir el proyecto
-  carousel.addEventListener('click', e=>{
-    if(moved>DRAG_THRESHOLD){ e.stopPropagation(); e.preventDefault(); moved=0; }
-  }, true);
+  carousel.addEventListener('click',e=>{ if(moved>6){ e.stopPropagation(); e.preventDefault(); moved=0; } },true);
 
-  // que el cursor creativo muestre su etiqueta también en los clones
-  if(window.__bindHover) window.__bindHover();
+  window.addEventListener('scroll',wake,{passive:true});
+  // en el celular la barra del navegador cambia el alto al scrollear: ahí no se vuelve a medir
+  window.addEventListener('resize',()=>{ if(window.innerWidth!==lastW || !window.matchMedia('(hover:none)').matches) measure(); });
+  if(window.ResizeObserver) new ResizeObserver(measure).observe(track);
+  measure();
 })();
 
+
+/* ---------- CONTACTO · la frase se arma con lo que se elige ---------- */
+(function(){
+  const box=document.querySelector('.ask'); if(!box) return;
+  const line=box.querySelector('.ask-line'), opts=box.querySelector('.ask-opts'), copy=document.getElementById('ask-copy');
+  const MAIL='constanzamasi02@gmail.com', WA='5492613824773', on=new Set();
+  const T={
+    es:{pre:'Hola Constanza, necesito',post:'para mi marca.',and:' y ',none:'Hola Constanza, quiero contarte sobre un proyecto.',subj:'Quiero trabajar con vos',copy:'Copiar email',ok:'¡Copiado!',group:'¿Qué necesitás?',
+      items:['reels y videos','ads','carruseles','branding','una landing page','motion graphics']},
+    en:{pre:'Hi Constanza, I need',post:'for my brand.',and:' and ',none:'Hi Constanza, I\u2019d like to tell you about a project.',subj:'I\u2019d like to work with you',copy:'Copy email',ok:'Copied!',group:'What do you need?',
+      items:['reels and videos','ads','carousels','branding','a landing page','motion graphics']}
+  };
+  const t=()=>T[document.documentElement.lang]||T.es;
+  function paint(){
+    const L=t(), pick=L.items.filter((_,i)=>on.has(i));
+    const parts=pick.map((x,i)=>(i?(i===pick.length-1?L.and:', '):'')+'<span class="ask-word">'+x+'</span>').join('');
+    line.innerHTML=L.pre+' '+(parts||'<span class="ask-blank" aria-hidden="true"></span>')+' '+L.post;
+    const msg=pick.length ? L.pre+' '+pick.map((x,i)=>(i?(i===pick.length-1?L.and:', '):'')+x).join('')+' '+L.post : L.none;
+    document.getElementById('ask-wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+    const fw=document.getElementById('foot-wa'); if(fw) fw.href='https://wa.me/'+WA+'?text='+encodeURIComponent(L.none);
+    document.getElementById('ask-mail').href='mailto:'+MAIL+'?subject='+encodeURIComponent(L.subj)+'&body='+encodeURIComponent(msg);
+  }
+  function build(){
+    const L=t();
+    opts.setAttribute('aria-label',L.group);
+    opts.innerHTML=L.items.map((x,i)=>'<button type="button" class="ask-opt" aria-pressed="'+on.has(i)+'" data-i="'+i+'">'+x+'</button>').join('');
+    copy.textContent=L.copy; paint();
+  }
+  opts.addEventListener('click',e=>{
+    const b=e.target.closest('.ask-opt'); if(!b) return;
+    box.classList.add('is-used'); // ya entendió que se toca: el pulso se apaga
+    const i=+b.dataset.i; if(on.has(i)) on.delete(i); else on.add(i);
+    b.setAttribute('aria-pressed',on.has(i)); paint();
+  });
+  let ct;
+  copy.addEventListener('click',async()=>{
+    try{ await navigator.clipboard.writeText(MAIL); copy.textContent=t().ok; }catch(_){ copy.textContent=MAIL; } // si el navegador no deja copiar, al menos lo muestra
+    clearTimeout(ct); ct=setTimeout(()=>{ copy.textContent=t().copy; },2600);
+  });
+  build();
+  window.__askLang=build;
+})();
 
 /* ---------- MARQUEE de logos · loop sin fin ---------- */
 (function(){
@@ -777,42 +1019,104 @@ if(fine && hero){
   const grid=document.getElementById('feed-grid');
   if(!grid) return;
   const F='assets/feed/';
-  // [proyecto, archivo, ancho, alto, esVideo]
+  // [proyecto, archivo, ancho, alto, esVideo, mockup, cuenta]
+  // redes → ig (publicación en el feed de Instagram) · reel (pantalla de Reels) · car (carrusel que pasa todas sus páginas;
+  //         "archivo" es el número de carrusel dentro de PROJ[proyecto].gallery.carruseles)
+  // ad → anuncio en el feed de Instagram, más grande. Mandan los videos y los ads; carruseles y marcas acompañan
+  // resto → laptop · browser · paper (láminas impresas)
   const ITEMS=[
-    ['mariadelluc','mdl-col',9,16,1], ['viralclip','vc-vocable',4,5], ['alex','alex-azucar',820,1280], ['aden','aden-growth',9,16,1],
-    ['silvia','silvia-c1',4,5], ['teresa','teresa-mente',4,5], ['david','david-noidea',4,5], ['academia','academia-1',16,9],
-    ['aden','aden-placa-1',1,1], ['silvia','silvia-v1',4,5,1], ['mariadelluc','mdl-dia',4,5], ['viralclip','vc-aiapply',4,5],
-    ['david','david-portada',9,16], ['mariadelluc','mdl-tortitas',9,16,1], ['teresa','teresa-atracon',4,5], ['alex','alex-engorda',820,1280],
-    ['aden','aden-bigdata',9,16,1], ['viralclip','vc-revid',4,5], ['mariadelluc','mdl-pres',16,9], ['silvia','silvia-portada',9,16],
-    ['david','david-motivos',4,5], ['teresa','teresa-estoicos',4,5], ['silvia','silvia-v2',4,5,1], ['academia','academia-2',16,9], ['armonia','armonia-01',16,9],
-    ['mariadelluc','mdl-car2',4,5], ['alex','alex-snack',820,1280], ['aden','aden-placa-2',1,1], ['viralclip','vc-odin',4,5],
-    ['mariadelluc','mdl-reel4',9,16,1], ['david','david-estatico',4,5], ['silvia','silvia-c2',4,5], ['aden','aden-capital',9,16,1],
-    ['armonia','armonia-07',16,9], ['armonia','armonia-02',16,9]
+    ['aden','aden-growth',9,16,1,'reel'], ['viralclip','ad-vocable-3',4,5,0,'ad','Vocable'], ['mariadelluc','mdl-col',9,16,1,'reel'],
+    ['viralclip','ad-aiapply-2',4,5,0,'ad','aiApply'], ['aden','aden-ciber-2',9,16,1,'reel'], ['viralclip','ad-revid-1',4,5,0,'ad','Revid.ai'],
+    ['mariadelluc','mdl-tortitas',9,16,1,'reel'], ['aden','landing-lider',16,9,1,'laptop'], ['aden','aden-bigdata',9,16,1,'reel'],
+    ['teresa',0,4,5,0,'car'], ['mariadelluc','mdl-becas',9,16,1,'reel'], ['viralclip','ad-odin-3',4,5,0,'ad','Odin'],
+    ['viralclip','ad-answerthis-2',4,5,0,'ad','AnswerThis'], ['silvia',0,4,5,0,'car'], ['aden','aden-growth-2',9,16,1,'reel'],
+    ['aden','aden-ciber',9,16,1,'reel'], ['viralclip','ad-outrank-2',4,5,0,'ad','Outrank'], ['aden','landing-doctoral',16,9,1,'browser'],
+    ['armonia','armonia-marca',16,9,0,'laptop'], ['silvia','silvia-v4',4,5,1,'ig'], ['viralclip','ad-aleads-2',4,5,0,'ad','A-Leads'],
+    ['viralclip','ad-vocable-1',4,5,0,'ad','Vocable'], ['mariadelluc','mdl-reel4',9,16,1,'reel'], ['david',0,4,5,0,'car'],
+    ['aden','landing-ciber',16,9,1,'laptop'], ['viralclip','ad-realestate-2',4,5,0,'ad','RealEstateContent.ai'], ['alex','alex-azucar',820,1280,0,'reel'],
+    ['david','david-portada',9,16,0,'reel'], ['academia','academia-1',16,9,0,'laptop'], ['viralclip','ad-aiapply-4',4,5,0,'ad','aiApply'],
+    ['viralclip','ad-revid-3',4,5,0,'ad','Revid.ai'], ['aden','aden-placa-1',1,1,0,'ig'], ['aden','landing-compliance',16,9,1,'browser'],
+    ['mariadelluc','mdl-pres',16,9,0,'laptop'], ['mariadelluc',0,4,5,0,'car'], ['armonia','armonia-01',16,9,0,'paper']
   ];
+  // proporción de cada escena (alto / ancho)
+  const STAGE={ad:1.46, ig:1.36, car:1.36, reel:1.44, paper:.86, laptop:.78, browser:.78};
+  const AD_BG=['var(--orange)','var(--olive)','var(--lime)','var(--hot-pink)'];
+  const SLIDE_MS=1900;
+  const IC={
+    heart:'<path d="M12 20.5S3.5 15.6 3.5 9.3A4.6 4.6 0 0 1 12 6.8a4.6 4.6 0 0 1 8.5 2.5c0 6.3-8.5 11.2-8.5 11.2Z"/>',
+    chat:'<path d="M20.5 20.5 19 16.2A8.6 8.6 0 1 0 16 19.4Z"/>',
+    send:'<path d="M21 3.5 2.8 9l7.4 4L14 20.8 21 3.5ZM10.2 13 21 3.5"/>',
+    save:'<path d="M5.5 3.5h13v17L12 14.6 5.5 20.5Z"/>'
+  };
+  const ic=n=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+IC[n]+'</svg>';
   const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const nameOf=k=>(PROJ[k]&&PROJ[k].name)||k;
   let cols=0, vidIO=null;
 
-  function tile(it, hidden){
-    const [k,f,w,h,v]=it;
-    const media = v
+  // miniatura liviana de cada página: assets/projects/x/y.jpg → assets/feed/car/x-y.jpg
+  const slideSrc=p=>F+'car/'+p.replace('assets/projects/','').replace(/\//g,'-');
+
+  // marcas: las páginas del manual pasan dentro del mockup; cada pieza arranca en una página distinta
+  const pages=(dir,list)=>list.split(' ').map(x=>'assets/projects/'+dir+x+'.jpg');
+  const DECKS={
+    armonia:pages('armonia/armonia-','01 02 03 06 07 08 09 10'),
+    academia:pages('academia/academia-','01 02 08 10 13 15 10a 10b'),
+    mariadelluc:pages('maria-de-lluc/pres1-','1 2 3 4 5')
+  };
+  const DECK_START={'academia-2':3,'armonia-02':1};
+  const DECK_MS=2300;
+
+  // foto o logo real de cada cuenta (assets/feed/av); las personas y ADEN usan su propia clave
+  const AV={'Vocable':'vocable','aiApply':'aiapply','Revid.ai':'revid','Odin':'odin','AnswerThis':'answerthis','Outrank':'outrank','A-Leads':'aleads','RealEstateContent.ai':'realestate'};
+  function tile(it, hidden, n){
+    const [k,f,w,h,v,m,who]=it;
+    const user=who||nameOf(k), ini='<span class="ig-av"><img src="'+F+'av/'+(AV[who]||k)+'.jpg?v=3" alt="" loading="lazy" decoding="async"></span>';
+    const deck = !v && (m==='laptop'||m==='browser'||m==='paper') && DECKS[k];
+    const media = f==='armonia-marca' ? '<div class="mk-mc"></div>' : deck
+      ? '<div class="mk-deck'+(m==='paper'?' is-pile':'')+'" data-start="'+(DECK_START[f]||0)+'">'+deck.map((p,x)=>'<img data-src="'+slideSrc(p)+'" style="z-index:'+(deck.length-x)+'" alt="" decoding="async">').join('')+'</div>'
+      : v
       ? '<video src="'+F+f+'.mp4" poster="'+F+f+'.jpg" muted loop playsinline preload="none"></video>'
-      : '<img src="'+F+f+'.jpg" alt="" loading="lazy" decoding="async">';
+      : (m==='car' ? '' : '<img src="'+F+f+'.jpg" alt="" loading="lazy" decoding="async">');
+    const scr = '<div class="mk-scr">'+media+'<i class="mk-glare"></i></div>';
+    let body;
+    if(m==='ig' || m==='car' || m==='ad'){
+      const C = m==='car' ? PROJ[k].gallery.carruseles[f] : null, ad = k==='viralclip'||k==='aden';
+      const head='<div class="ig-head">'+ini+'<b>'+user+(ad?'<small>'+(lang==='en'?'Sponsored':'Publicidad')+'</small>':'')+'</b><em>•••</em></div>';
+      const view = C
+        ? '<div class="ig-media"><div class="ig-track">'+C.slides.map(p=>/\.mp4$/.test(p)
+            ? '<video data-src="'+slideSrc(p)+'" muted loop playsinline preload="none"></video>'
+            : '<img data-src="'+slideSrc(p)+'" alt="" decoding="async">').join('')+'</div><span class="ig-num">1/'+C.slides.length+'</span></div>'
+        : '<div class="ig-media" style="aspect-ratio:var(--par)">'+media+'</div>';
+      const dots = C ? '<span class="ig-dots">'+C.slides.map((_,x)=>'<i'+(x?'':' class="is-on"')+'></i>').join('')+'</span>' : '';
+      const cap = C ? (lang==='en'?(C.label_en||C.label_es):C.label_es) : '';
+      body='<div class="ig-app">'+head+view+'<div class="ig-acts">'+ic('heart')+ic('chat')+ic('send')+dots+ic('save')+'</div>'
+        +(cap?'<p class="ig-cap"><b>'+user+'</b> '+cap+'</p>':'')
+        +'<div class="ig-head ig-next">'+ini+'<b>'+user+'</b><em>•••</em></div><div class="ig-rest"></div></div>';
+    }else if(m==='reel'){
+      body='<div class="mk-scr">'+media+'<div class="rl-side">'+ic('heart')+ic('chat')+ic('send')+'</div>'
+        +(k==='alex'?'':'<div class="rl-user">'+ini+'<b>'+user+'</b></div>')+'</div>'; // las portadas de Alex ya traen las vistas en esa esquina
+    }else{
+      body = m==='laptop' ? '<div class="mk-lid">'+scr+'</div><div class="mk-base"></div>'
+        : m==='browser' ? '<div class="mk-bar"><i></i><i></i><i></i></div>'+scr
+        : '<i class="mk-sheet s2"></i><i class="mk-sheet s1"></i>'+scr;
+    }
     const a11y = hidden ? ' aria-hidden="true" tabindex="-1"' : ' role="link" tabindex="0" aria-label="'+nameOf(k)+'"';
-    return '<div class="feed-item'+(v?' is-video':'')+'" data-project="'+k+'" data-cursor="VER" style="--ar:'+w+'/'+h+'"'+a11y+'>'
-      + media + '<span class="feed-tag">'+nameOf(k)+'</span></div>';
+    return '<div class="feed-item p-'+k+(reduce?' on':'')+'" data-project="'+k+'" data-cursor="VER" style="--ar:1/'+STAGE[m]+';--par:'+w+'/'+h+';--dl:-'+(n*1.7%9).toFixed(1)+'s'+(m==='ad'?';background:'+AD_BG[ITEMS.filter(x=>x[5]==='ad').indexOf(it)%4]:'')+'"'+a11y+'>'
+      + '<div class="mk-in"><div class="mk mk-'+m+(w>h?' is-land':'')+(n%2?' is-alt':'')+'">'+body+'</div></div>'
+      + '<span class="feed-tag">'+nameOf(k)+'</span></div>';
   }
 
-  function colCount(){ const w=window.innerWidth; return w>1080?4:(w>700?3:2); }
+  function colCount(){ const w=window.innerWidth; return w>700?3:2; }
 
   function build(){
     const n=colCount(); if(n===cols) return; cols=n;
+    grid.querySelectorAll('.feed-item').forEach(el=>clearInterval(el._t));
     // reparte cada pieza en la columna más corta para que queden parejas
     const buckets=Array.from({length:n},()=>({h:0,items:[]}));
-    ITEMS.forEach(it=>{ const b=buckets.reduce((a,c)=>c.h<a.h?c:a); b.items.push(it); b.h+=it[3]/it[2]; });
+    ITEMS.forEach(it=>{ const b=buckets.reduce((a,c)=>c.h<a.h?c:a); b.items.push(it); b.h+=STAGE[it[5]]; });
     grid.innerHTML=buckets.map((b,i)=>{
-      const once=b.items.map(it=>tile(it,false)).join('');
-      const twice=reduce?'':b.items.map(it=>tile(it,true)).join('');
+      const once=b.items.map((it,x)=>tile(it,false,x+i)).join('');
+      const twice=reduce?'':b.items.map((it,x)=>tile(it,true,x+i)).join('');
       return '<div class="feed-col'+(i%2?' is-down':'')+'"><div class="feed-inner">'+once+twice+'</div></div>';
     }).join('');
     if(window.__bindHover) window.__bindHover();
@@ -828,16 +1132,48 @@ if(fine && hero){
     });
   }
 
-  // los videos solo reproducen mientras se ven
+  // carruseles: pasan página por página y vuelven a empezar
+  function showSlide(el,i){
+    const t=el.querySelector('.ig-track'), n=t.children.length; i=i%n; el._i=i;
+    t.style.transform='translateX('+(-100*i)+'%)';
+    el.querySelector('.ig-num').textContent=(i+1)+'/'+n;
+    el.querySelectorAll('.ig-dots i').forEach((d,x)=>d.classList.toggle('is-on',x===i));
+    [...t.children].forEach((c,x)=>{ if(c.tagName!=='VIDEO') return; if(x===i&&!reduce){ c.muted=true; const p=c.play(); if(p&&p.catch) p.catch(()=>{}); } else c.pause(); });
+  }
+  function startCar(el){
+    el.querySelectorAll('[data-src]').forEach(c=>{ c.src=c.dataset.src; c.removeAttribute('data-src'); });
+    clearInterval(el._t);
+    if(reduce) return;
+    el._t=setInterval(()=>showSlide(el,(el._i||0)+1),SLIDE_MS);
+  }
+  function showPage(el,i){
+    const d=el.querySelector('.mk-deck'), P=[...d.children]; i=i%P.length; el._i=i;
+    if(!d.classList.contains('is-pile')){ P.forEach(c=>{ c.style.transform='translateX('+(-100*i)+'%)'; }); return; }
+    P.forEach((c,x)=>c.classList.toggle('is-off',x<i));
+  }
+  function startDeck(el){
+    const d=el.querySelector('.mk-deck');
+    d.querySelectorAll('[data-src]').forEach(c=>{ c.src=c.dataset.src; c.removeAttribute('data-src'); });
+    clearInterval(el._t);
+    if(el._i==null) showPage(el,+d.dataset.start);
+    if(!reduce) el._t=setInterval(()=>showPage(el,el._i+1),DECK_MS);
+  }
+  function stopCar(el){ clearInterval(el._t); showSlide(el,0); }
+
+  // cada mockup se arma al entrar en pantalla; animación, video y carrusel solo corren mientras se ven
   function bindVideos(){
     if(vidIO) vidIO.disconnect();
-    if(reduce) return;
     vidIO=new IntersectionObserver(ents=>ents.forEach(en=>{
-      const v=en.target;
+      const el=en.target, isCar=!!el.querySelector('.ig-track'), v=isCar?null:el.querySelector('video');
+      if(!reduce) el.classList.toggle('on', en.isIntersecting);
+      if(el.querySelector('.mk-mc')){ if(window.__marca) window.__marca[en.isIntersecting?'start':'stop'](el); return; }
+      if(el.querySelector('.mk-deck')){ if(en.isIntersecting) startDeck(el); else clearInterval(el._t); return; }
+      if(isCar){ if(en.isIntersecting) startCar(el); else stopCar(el); return; }
+      if(!v || reduce) return;
       if(en.isIntersecting){ v.muted=true; const p=v.play(); if(p&&p.catch) p.catch(()=>{}); }
       else v.pause();
-    }),{rootMargin:'80px 0px'});
-    grid.querySelectorAll('video').forEach(v=>{ v.muted=true; vidIO.observe(v); });
+    }),{threshold:.08});
+    grid.querySelectorAll('.feed-item').forEach(el=>vidIO.observe(el));
   }
 
   grid.addEventListener('keydown',e=>{
@@ -847,7 +1183,136 @@ if(fine && hero){
   });
 
   build();
+  window.__feedLang=()=>{ cols=0; build(); };
   let rt; window.addEventListener('resize',()=>{ clearTimeout(rt); rt=setTimeout(()=>{ const before=cols; build(); if(before===cols) setSpeeds(); },200); });
+})();
+
+/* ---------- ESCENAS · la pantalla queda fija y el scroll mueve las piezas ---------- */
+(function(){
+  const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+  const seg=(p,a,b)=>cl((p-a)/(b-a));                    // tramo a→b convertido en 0→1
+  const io3=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2, out=t=>1-Math.pow(1-t,3);
+  const mix=(a,b,t)=>a+(b-a)*t;
+
+  // sigue el scroll con una inercia corta, igual con cualquier tasa de cuadros; solo trabaja cerca de la pantalla
+  function follow(el,goal,paint){
+    let pos=-1, run=false, tp=0;
+    const loop=t=>{
+      const g=goal(), k=1-Math.exp(-Math.min(400,Math.max(8,t-tp))/70); tp=t;
+      pos=pos<0||Math.abs(g-pos)<.0004?g:pos+(g-pos)*k; paint(pos);
+      if(pos!==g) requestAnimationFrame(loop); else run=false;
+    };
+    const wake=()=>{
+      const r=el.getBoundingClientRect(), vh=window.innerHeight;
+      if(run || (pos>=0 && (r.top>vh*1.5||r.bottom<-vh*.5) && (pos===0||pos===1))) return;
+      run=true; tp=performance.now(); requestAnimationFrame(loop);
+    };
+    window.addEventListener('scroll',wake,{passive:true});
+    window.addEventListener('resize',()=>{ paint(Math.max(0,pos)); wake(); });
+    wake();
+  }
+  const pinned=(el,paint)=>{
+    if(calmUI){ el.classList.add('is-still'); paint(1); window.addEventListener('resize',()=>paint(1)); return; }
+    follow(el,()=>cl(-el.getBoundingClientRect().top/Math.max(1,el.offsetHeight-el.firstElementChild.offsetHeight)),paint);
+  };
+  const opens=el=>{
+    el.addEventListener('click',()=>openProj(el.dataset.project));
+    if(el.tagName!=='BUTTON') el.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); openProj(el.dataset.project); } });
+  };
+
+  /* 1 · el reel que sale del feed */
+  const rs=document.getElementById('reels');
+  if(rs){
+    const ph=[...rs.querySelectorAll('.rs-ph')]; ph.forEach(opens);
+    pinned(rs,p=>{
+      const grow=io3(seg(p,0,.5)), open=out(seg(p,.4,.88)), w=ph[0].offsetWidth, s=mix(.44,1,grow);
+      ph.forEach(el=>{
+        const o=+el.dataset.o, a=Math.abs(o), S=[1,.82,.66][a];
+        const x=a?Math.sign(o)*(w*(1+S)/2+24+(a>1?w*.74+24:0)):0;
+        el.style.zIndex=3-a;
+        el.style.transform='translate('+(x*open).toFixed(1)+'px,'+(a?mix(0,(o%2?1:-1)*w*.05,open):0).toFixed(1)+'px) scale('+(a?s*mix(.9,S,open):s).toFixed(4)+')';
+        el.style.visibility=a&&open<=0?'hidden':'visible';
+      });
+    });
+    if(!calmUI) new IntersectionObserver(en=>en.forEach(x=>rs.querySelectorAll('video').forEach(v=>{
+      if(x.isIntersecting){ v.muted=true; const q=v.play(); if(q&&q.catch) q.catch(()=>{}); } else v.pause();
+    }))).observe(rs);
+  }
+
+  /* 2 · armon.ia en el mockup del feed: trazos → logotipo → isotipo → paleta → manual, en bucle mientras se ve */
+  const marca=mc=>{
+    const $=s=>mc.querySelector(s), cam=$('.mc-cam'), G=$('.mc-lines'), L=[...G.children], clip=$('clipPath rect'), word=$('.mc-word'), bar=$('.mc-i'), iso=$('.mc-iso0'),
+      tile=$('.mc-tile'), pal=[...mc.querySelectorAll('.mc-pal i')], pg=[...mc.querySelectorAll('.mc-pages img')];
+    const X=L.map(l=>cl((+l.dataset.x+300)/2700)), CX=1160, CY=554, IX=2132, base=word.getAttribute('transform');
+    return p=>{
+      const W=mc.clientWidth, H=mc.clientHeight, fit=W*.84/2350;
+      // cámara: arranca cerca, recorre las letras y se aleja hasta ver la palabra completa
+      const back=io3(seg(p,.1,.32)), z=mix(1.7,1,back)*fit, fx=mix(640,CX,back);
+      const toIso=io3(seg(p,.47,.6)), side=tile.offsetWidth, zi=side*.62/92/4.272;
+      const Z=mix(z,zi,toIso), px=mix(fx,IX,toIso), cy=H*.5;
+      cam.setAttribute('transform','translate('+(W/2-px*Z).toFixed(2)+' '+(cy-CY*Z).toFixed(2)+') scale('+Z.toFixed(5)+')');
+      G.setAttribute('stroke-width',(.8/Z).toFixed(3));
+      G.style.opacity=(mix(.62,.2,seg(p,.3,.4))*(1-seg(p,.42,.5))).toFixed(3);
+      const d=seg(p,0,.27);
+      L.forEach((l,i)=>{ l.style.strokeDashoffset=(1-io3(seg(d,X[i]*.55,X[i]*.55+.45))).toFixed(4); });
+      clip.setAttribute('width',(2700*io3(seg(p,.26,.42))).toFixed(0));
+      word.style.opacity=bar.style.opacity=(1-seg(p,.47,.54)).toFixed(3);
+      // isotipo dentro del ícono
+      const t=seg(p,.585,.64), away=io3(seg(p,.83,.92));
+      iso.style.opacity=p>=.6?0:1;
+      tile.style.opacity=p>=.6?(1-seg(away,.5,1)).toFixed(3):0;
+      tile.style.backgroundColor='rgba(247,244,242,'+seg(p,.6,.65).toFixed(3)+')';
+      tile.style.transform='scale('+mix(1,.6,away).toFixed(4)+')';
+      pal.forEach((c,i)=>{ c.style.transform='translateY('+(H*1.02*(1-out(seg(p,.67+i*.025,.76+i*.025)))).toFixed(1)+'px)'; });
+      pg.forEach((c,i)=>{ const q=out(seg(p,.82+i*.016,.92+i*.016)); c.style.transform='translateY('+(H*1.1*(1-q)).toFixed(1)+'px) rotate('+((i%2?5:-5)*(1-q)).toFixed(2)+'deg)'; });
+    };
+  };
+  let mcN=0;
+  window.__marca={
+    start(el){
+      const s=el.querySelector('.mk-mc'); if(!s) return;
+      if(!s._paint){
+        const n=document.getElementById('marca-tpl').content.cloneNode(true), id='mc-clip-'+(++mcN);
+        n.querySelector('clipPath').id=id; n.querySelector('[clip-path]').setAttribute('clip-path','url(#'+id+')');
+        n.querySelectorAll('[data-src]').forEach(c=>{ c.src=c.dataset.src; c.removeAttribute('data-src'); });
+        s.appendChild(n); s._paint=marca(s.firstElementChild); s._t=0;
+      }
+      if(calmUI){ s._paint(.45); return; }
+      if(s._on) return;
+      s._on=true; let last=performance.now();
+      const step=t=>{
+        if(!s._on) return;
+        s._t=(s._t+Math.min(100,t-last))%13200; last=t;              // 11 s de animación + pausa en el manual
+        s._paint(cl(s._t/11000)); s.firstElementChild.style.opacity=(1-seg(s._t,12850,13150)).toFixed(3);
+        requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    },
+    stop(el){ const s=el.querySelector('.mk-mc'); if(s) s._on=false; }
+  };
+
+  /* 3 · experiencia: tarjetas que se apilan; la de abajo se achica cuando llega la siguiente */
+  const ex=document.querySelector('.exp');
+  if(ex && !calmUI){
+    const R=[...ex.children]; R.forEach((r,i)=>r.style.setProperty('--n',i));
+    let q=false;
+    const fit=()=>{ // si una tarjeta no entra en la pantalla, no se apilan: así nunca queda texto tapado
+      ex.classList.toggle('is-stack',R.every(r=>r.offsetHeight<=window.innerHeight-70-14*(R.length-1)-10)); draw();
+    };
+    const draw=()=>{
+      q=false; const on=ex.classList.contains('is-stack'), vh=window.innerHeight;
+      R.forEach((r,i)=>{
+        const nx=R[i+1]; if(!on||!nx){ r.style.transform=''; return; }
+        const T=70+14*(i+1), c=cl(1-(nx.getBoundingClientRect().top-T)/(vh*.6));
+        r.style.transform='scale('+(1-.05*c).toFixed(4)+')';
+      });
+    };
+    window.addEventListener('scroll',()=>{ if(!q){ q=true; requestAnimationFrame(draw); } },{passive:true});
+    window.addEventListener('resize',fit); window.addEventListener('load',fit); fit();
+    if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fit);
+  }
+
+  if(window.__bindHover) window.__bindHover();
 })();
 
 })();

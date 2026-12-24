@@ -33,7 +33,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="styles.css?v=20261215b">
+<link rel="stylesheet" href="styles.css?v=20261225q">
 </head>
 <body data-cursor-on="1">
 
@@ -52,6 +52,7 @@
   <div class="hero-marquee" aria-label="Empresas que colaboraron conmigo">
     <div class="hm-mask">
       <div class="hm-track" id="hero-logo-track">
+        <span class="hm-item" role="img" aria-label="ADEN International Business School" style="--logo:url('assets/logos/aden.png?v=4');--ar:3.52;--h:30px"></span>
         <span class="hm-item" role="img" aria-label="Vocable" style="--logo:url('assets/logos/vocable.png');--ar:4.87;--h:18px"></span>
         <span class="hm-item" role="img" aria-label="Outrank" style="--logo:url('assets/logos/outrank.png');--ar:4.07;--h:20px"></span>
         <span class="hm-item" role="img" aria-label="Revid.ai" style="--logo:url('assets/logos/revid.png');--ar:4.31;--h:19px"></span>
@@ -105,28 +106,42 @@
   </a>
 </section>
 
+<!-- ===== TRANSICIÓN · escalera de colores con halo ===== -->
+<div class="stairs" aria-hidden="true"><i style="--c:0"></i><i style="--c:1"></i><i style="--c:2"></i><i style="--c:3"></i><i style="--c:4"></i><i style="--c:5"></i><i style="--c:6"></i><i style="--c:7"></i><i style="--c:8"></i><i style="--c:9"></i><i style="--c:10"></i><i style="--c:11"></i></div>
+
 <main class="sections">
+
+  <!-- ===== 00 · FEED · piezas en mockups animados, justo después de la portada ===== -->
+  <section class="block reveal" id="feed" aria-label="Feed de piezas">
+    <h2 class="fill-head" data-i18n="feed-head">Contenido que <span class="mark">frena el scroll</span> y hace que tu marca se reconozca.</h2>
+    <div class="feed" id="feed-grid"></div>
+  </section>
+
+  <!-- ===== ESCENA · un reel sale del feed y crece ===== -->
+  <section class="scene" id="reels" data-scene="reels" aria-label="Reels">
+    <div class="scene-pin rs">
+      <div class="rs-ph" data-o="-2" data-project="mariadelluc" data-cursor="VER" role="link" tabindex="0" aria-label="María de Lluc"><video src="assets/feed/mdl-tortitas.mp4" poster="assets/feed/mdl-tortitas.jpg" muted loop playsinline preload="none"></video></div>
+      <div class="rs-ph" data-o="2" data-project="aden" data-cursor="VER" role="link" tabindex="0" aria-label="ADEN"><video src="assets/feed/aden-ciber.mp4" poster="assets/feed/aden-ciber.jpg" muted loop playsinline preload="none"></video></div>
+      <div class="rs-ph" data-o="-1" data-project="mariadelluc" data-cursor="VER" role="link" tabindex="0" aria-label="María de Lluc"><video src="assets/feed/mdl-col.mp4" poster="assets/feed/mdl-col.jpg" muted loop playsinline preload="none"></video></div>
+      <div class="rs-ph" data-o="1" data-project="aden" data-cursor="VER" role="link" tabindex="0" aria-label="ADEN"><video src="assets/feed/aden-growth.mp4" poster="assets/feed/aden-growth.jpg" muted loop playsinline preload="none"></video></div>
+      <div class="rs-ph" data-o="0" data-project="aden" data-cursor="VER" role="link" tabindex="0" aria-label="ADEN"><video src="assets/feed/reel-hero.mp4" poster="assets/feed/reel-hero.jpg" muted loop playsinline preload="none"></video></div>
+    </div>
+  </section>
+
+  <!-- ===== CINTAS cruzadas en movimiento ===== -->
+  <div class="tapes">
+    <div class="tape tape-a" aria-hidden="true"><div class="tape-track"><span class="tape-run" aria-hidden="true"><span data-i18n="tape-r1">Diseño gráfico</span><i></i><span data-i18n="tape-r2">Reels</span><i></i><span data-i18n="tape-r3">Carruseles</span><i></i><span data-i18n="tape-r4">Motion graphics</span><i></i><span data-i18n="tape-r5">Landing pages</span><i></i><span data-i18n="tape-r6">Branding</span><i></i></span><span class="tape-run" aria-hidden="true"><span data-i18n="tape-r1">Diseño gráfico</span><i></i><span data-i18n="tape-r2">Reels</span><i></i><span data-i18n="tape-r3">Carruseles</span><i></i><span data-i18n="tape-r4">Motion graphics</span><i></i><span data-i18n="tape-r5">Landing pages</span><i></i><span data-i18n="tape-r6">Branding</span><i></i></span><span class="tape-run" aria-hidden="true"><span data-i18n="tape-r1">Diseño gráfico</span><i></i><span data-i18n="tape-r2">Reels</span><i></i><span data-i18n="tape-r3">Carruseles</span><i></i><span data-i18n="tape-r4">Motion graphics</span><i></i><span data-i18n="tape-r5">Landing pages</span><i></i><span data-i18n="tape-r6">Branding</span><i></i></span><span class="tape-run" aria-hidden="true"><span data-i18n="tape-r1">Diseño gráfico</span><i></i><span data-i18n="tape-r2">Reels</span><i></i><span data-i18n="tape-r3">Carruseles</span><i></i><span data-i18n="tape-r4">Motion graphics</span><i></i><span data-i18n="tape-r5">Landing pages</span><i></i><span data-i18n="tape-r6">Branding</span><i></i></span></div></div>
+    <div class="tape tape-b"><div class="tape-track"><span class="tape-run"><span data-i18n="tape-r1">Diseño gráfico</span><i></i><span data-i18n="tape-r2">Reels</span><i></i><span data-i18n="tape-r3">Carruseles</span><i></i><span data-i18n="tape-r4">Motion graphics</span><i></i><span data-i18n="tape-r5">Landing pages</span><i></i><span data-i18n="tape-r6">Branding</span><i></i></span><span class="tape-run" aria-hidden="true"><span data-i18n="tape-r1">Diseño gráfico</span><i></i><span data-i18n="tape-r2">Reels</span><i></i><span data-i18n="tape-r3">Carruseles</span><i></i><span data-i18n="tape-r4">Motion graphics</span><i></i><span data-i18n="tape-r5">Landing pages</span><i></i><span data-i18n="tape-r6">Branding</span><i></i></span><span class="tape-run" aria-hidden="true"><span data-i18n="tape-r1">Diseño gráfico</span><i></i><span data-i18n="tape-r2">Reels</span><i></i><span data-i18n="tape-r3">Carruseles</span><i></i><span data-i18n="tape-r4">Motion graphics</span><i></i><span data-i18n="tape-r5">Landing pages</span><i></i><span data-i18n="tape-r6">Branding</span><i></i></span><span class="tape-run" aria-hidden="true"><span data-i18n="tape-r1">Diseño gráfico</span><i></i><span data-i18n="tape-r2">Reels</span><i></i><span data-i18n="tape-r3">Carruseles</span><i></i><span data-i18n="tape-r4">Motion graphics</span><i></i><span data-i18n="tape-r5">Landing pages</span><i></i><span data-i18n="tape-r6">Branding</span><i></i></span></div></div>
+  </div>
 
   <!-- ===== 01 · SOBRE MÍ ===== -->
   <section class="block reveal" id="about">
     <div class="about-sparkles" aria-hidden="true">
-      <span class="spk flower" style="--s:54px;--c:var(--hot-pink);top:3%;left:9%;--d:.2s"></span>
       <span class="spk flower" style="--s:38px;--c:var(--pink-soft);top:22%;left:80%;--d:1.3s"></span>
       <span class="spk flower" style="--s:30px;--c:var(--orange);top:58%;left:90%;--d:.7s"></span>
-      <span class="spk flower" style="--s:46px;--c:var(--hot-pink);top:80%;left:4%;--d:1.9s"></span>
-      <span class="spk flower" style="--s:34px;--c:var(--lime);top:50%;left:50%;--d:1.1s"></span>
-      <span class="spk flower" style="--s:26px;--c:var(--pink-soft);top:90%;left:46%;--d:.4s"></span>
-      <span class="spk gem" style="--s:30px;--c:var(--hot-pink);top:6%;left:3%;--d:0s"></span>
-      <span class="spk" style="--s:22px;--c:var(--orange);top:12%;left:46%;--d:1.1s"></span>
       <span class="spk gem" style="--s:18px;--c:var(--lime);top:4%;left:72%;--d:.6s"></span>
       <span class="spk" style="--s:34px;--c:var(--hot-pink);top:30%;left:88%;--d:1.8s"></span>
-      <span class="spk gem" style="--s:24px;--c:var(--orange);top:52%;left:2%;--d:.9s"></span>
-      <span class="spk" style="--s:16px;--c:var(--olive);top:64%;left:38%;--d:2.2s"></span>
       <span class="spk gem" style="--s:28px;--c:var(--lime);top:74%;left:66%;--d:.3s"></span>
-      <span class="spk" style="--s:20px;--c:var(--hot-pink);top:86%;left:14%;--d:1.4s"></span>
-      <span class="spk gem" style="--s:22px;--c:var(--orange);top:92%;left:54%;--d:2s"></span>
-      <span class="spk" style="--s:26px;--c:var(--lime);top:44%;left:60%;--d:.7s"></span>
-      <span class="spk gem" style="--s:16px;--c:var(--hot-pink);top:20%;left:24%;--d:1.6s"></span>
       <span class="spk" style="--s:30px;--c:var(--orange);top:70%;left:92%;--d:.5s"></span>
     </div>
     <div class="section-head">
@@ -135,8 +150,9 @@
 
     <div class="about">
       <div class="about-text">
-        <p class="lead" data-i18n="s1-p1"><strong>¡Hola! Soy María Constanza Masi Pino</strong>, diseñadora gráfica y digital basada en Mendoza, Argentina. Mi trabajo vive en la intersección entre la creatividad visual, el contenido digital y el diseño estratégico, y lo impulsa una combinación de experiencia real en agencias, proyectos propios y una búsqueda constante de crecimiento.</p>
-        <p data-i18n="s1-p2">Trabajé de forma remota para agencias de marketing digital como <strong>La Ofitcina</strong> y <strong>Viralclip.io</strong>, y de manera independiente para clientes de rubros muy distintos: real estate, deportistas, coaches y más. En las agencias aprendí a trabajar con ritmo y a cumplir tiempos sin resignar calidad; el trabajo independiente me enseñó a escuchar al cliente y a traducir su visión en piezas concretas. Juntos me dieron algo que ningún aula reemplaza: la capacidad de adaptarme, resolver y crear bajo presión real. Además, incorporo herramientas de inteligencia artificial en mi proceso creativo para optimizar tiempos y expandir posibilidades.</p>
+        <p class="lead" data-i18n="s1-p1"><strong>¡Hola! Soy María Constanza Masi Pino</strong>, diseñadora gráfica y digital basada en Mendoza, Argentina. Mi trabajo vive en la intersección entre la creatividad visual, el contenido digital y el diseño estratégico, con la inteligencia artificial integrada al proceso creativo y el criterio de diseñadora al mando.</p>
+        <p data-i18n="s1-p2">Hoy soy diseñadora gráfica del área de Growth de <strong>ADEN International Business School</strong>, donde creo anuncios, videos y landings para sus campañas, y trabajo con el equipo de marketing de <strong>Miami Dade Bar</strong>. Antes pasé por agencias como <strong>La Ofitcina</strong> y <strong>Viralclip.io</strong>, y sigo atendiendo de manera independiente a clientes de rubros muy distintos: real estate, deportistas, coaches y más. En las agencias aprendí a trabajar con ritmo y a cumplir tiempos sin resignar calidad; el trabajo independiente me enseñó a escuchar al cliente y a traducir su visión en piezas concretas.</p>
+        <p data-i18n="s1-p4">Uso <strong>IA en distintas etapas del proceso creativo</strong>: para explorar ideas, generar imágenes, video y voces, y probar más caminos en menos tiempo. El <strong>criterio lo pongo yo</strong>: defino el concepto, elijo qué sirve y qué se descarta, y trabajo la composición, la tipografía, el color y el ritmo hasta que la pieza responde a la marca y a su objetivo.</p>
         <p data-i18n="s1-p3">Actualmente curso la <strong>Licenciatura en Diseño Gráfico y Digital</strong> en la Universidad Champagnat, sumando base teórica a lo que ya construí en la práctica durante tres años. Cuando no estoy diseñando, exploro tendencias visuales, viajo para descubrir nuevas expresiones de creatividad, canto canciones viejas en escenarios y veo musicales que amo.</p>
       </div>
 
@@ -159,6 +175,11 @@
         </div>
       </div>
     </div>
+    <dl class="facts">
+      <div><dt>+45</dt><dd data-i18n="fact-1">proyectos completados</dd></div>
+      <div><dt>+5</dt><dd data-i18n="fact-2">países con clientes</dd></div>
+      <div><dt data-i18n="fact-3-n">3 años</dt><dd data-i18n="fact-3">diseñando para marcas y agencias</dd></div>
+    </dl>
   </section>
 
   <!-- ===== 02 · FICHA TÉCNICA ===== -->
@@ -172,7 +193,7 @@
       <!-- educación -->
       <div class="fblock">
         <div class="eyh"><h3 data-i18n="fh-edu">Educación</h3></div>
-        <div class="ebox">
+        <div class="ebox plain">
           <div class="edu-list">
             <div class="edu" style="--bg:var(--lime)">
               <span class="yr">2020 · BACHILLERATO</span>
@@ -199,23 +220,27 @@
         <!-- experiencia · sin números -->
         <div class="fblock fblock-exp">
           <div class="eyh"><h3 data-i18n="fh-exp">Experiencia</h3></div>
-          <div class="ebox dark">
+          <div class="ebox plain">
             <div class="exp">
               <div class="exp-row">
                 <div class="exp-meta"><div class="yr" data-i18n="exp-aden-yr">2026 — ACTUALIDAD</div><div class="loc" data-i18n="exp-loc-aden">Área de Growth</div></div>
                 <div class="exp-c"><h4>ADEN</h4><p data-i18n="exp-aden-p">Me desempeño como diseñadora gráfica del área de Growth de ADEN International Business School. Diseño las piezas que acompañan las estrategias de captación y crecimiento: anuncios para campañas pagas, contenido para redes, landings y materiales promocionales de sus programas, trabajando junto al equipo de marketing para que cada pieza comunique con claridad y convierta.</p></div>
+                <div class="exp-pics" aria-hidden="true"><img src="assets/feed/aden-growth-2.jpg" alt="" loading="lazy" decoding="async"><img src="assets/feed/aden-placa-2.jpg" alt="" loading="lazy" decoding="async"><img src="assets/feed/aden-ciber-2.jpg" alt="" loading="lazy" decoding="async"></div>
               </div>
               <div class="exp-row">
                 <div class="exp-meta"><div class="yr" data-i18n="exp-1-yr">2023 — ACTUALIDAD</div><div class="loc" data-i18n="exp-loc-remote">en remoto · worldwide</div></div>
                 <div class="exp-c"><h4>Freelancer</h4><p data-i18n="exp-1-p">Atiendo clientes de Argentina, EE.UU., España, Australia, Sudáfrica y otros países. Diseño contenido para redes, branding e identidad visual y documentos adaptados al branding de cada cliente. Con más de 45 proyectos completados, aprendí a escuchar lo que cada cliente necesita y a traducirlo en diseños que no solo se ven bien, sino que comunican y conectan.</p></div>
+                <div class="exp-pics" aria-hidden="true"><img src="assets/feed/car/academia-academia-10b.jpg" alt="" loading="lazy" decoding="async"><img src="assets/feed/academia-1.jpg" alt="" loading="lazy" decoding="async"><img src="assets/feed/armonia-01.jpg" alt="" loading="lazy" decoding="async"></div>
               </div>
               <div class="exp-row">
                 <div class="exp-meta"><div class="yr">2024 — 2025</div><div class="loc" data-i18n="exp-loc-andorra">Andorra · remoto</div></div>
                 <div class="exp-c"><h4>La Ofitcina</h4><p data-i18n="exp-2-p">Agencia de marketing digital especializada en creadores del mundo fitness. Fue donde realmente me formé como diseñadora en un entorno profesional exigente. Gestioné hasta 10 proyectos simultáneos, planteé identidades visuales desde cero y diseñé contenido para redes con planificación mensual. Aprendí a trabajar con deadlines reales, a organizarme con Notion y Slack, y a entender que en un equipo de 20 personas el trabajo de cada uno impacta en el del resto.</p></div>
+                <div class="exp-pics" aria-hidden="true"><img src="assets/feed/silvia-c1.jpg" alt="" loading="lazy" decoding="async"><img src="assets/feed/teresa-mente.jpg" alt="" loading="lazy" decoding="async"><img src="assets/feed/david-motivos.jpg" alt="" loading="lazy" decoding="async"></div>
               </div>
               <div class="exp-row">
                 <div class="exp-meta"><div class="yr">2024 — 2025</div><div class="loc" data-i18n="exp-loc-andorra2">Andorra · remoto</div></div>
                 <div class="exp-c"><h4>Viralclip.io</h4><p data-i18n="exp-3-p">Agencia especializada en ads de Andorra. Me ubicó en un rol pionero: fui la primera diseñadora gráfica del equipo. Impulsé alineamientos estéticos para el diseño de anuncios basados en la identidad de marca de empresas desarrolladoras de IA, logrando viralizar ads y aumentar las suscripciones de sus clientes.</p></div>
+                <div class="exp-pics" aria-hidden="true"><img src="assets/feed/ad-aiapply-2.jpg" alt="" loading="lazy" decoding="async"><img src="assets/feed/ad-vocable-3.jpg" alt="" loading="lazy" decoding="async"><img src="assets/feed/ad-revid-1.jpg" alt="" loading="lazy" decoding="async"></div>
               </div>
               <div class="exp-row">
                 <div class="exp-meta"><div class="yr" data-i18n="exp-4-yr">2026 — ACTUALIDAD</div><div class="loc" data-i18n="exp-loc-miami">EE.UU. · remoto</div></div>
@@ -233,6 +258,8 @@
             <div class="sw" style="--rot:6deg"><img src="assets/software/photoshop.png" alt="Photoshop"><span class="nm">Photoshop</span></div>
             <div class="sw" style="--rot:-4deg"><img src="assets/software/InDesign.png" alt="InDesign"><span class="nm">InDesign</span></div>
             <div class="sw" style="--rot:4deg"><img src="assets/software/Premiere.png" alt="Premiere"><span class="nm">Premiere</span></div>
+            <div class="sw" style="--rot:-5deg"><img src="assets/software/aftereffects.png" alt="After Effects"><span class="nm">After Effects</span></div>
+            <div class="sw" style="--rot:5deg"><img src="assets/software/firefly.png" alt="Adobe Firefly"><span class="nm">Adobe Firefly</span></div>
             <div class="sw" style="--rot:8deg"><img src="assets/software/blender.png" alt="Blender"><span class="nm">Blender</span></div>
             <div class="sw" style="--rot:-6deg"><img src="assets/software/figma.png" alt="Figma"><span class="nm">Figma</span></div>
             <div class="sw" style="--rot:6deg"><img src="assets/software/notion-v2.png" alt="Notion" style="object-fit: contain"><span class="nm">Notion</span></div>
@@ -242,6 +269,12 @@
             <div class="sw" style="--rot:5deg"><img src="assets/software/claude.png" alt="Claude"><span class="nm">Claude</span></div>
             <div class="sw" style="--rot:-4deg"><img src="assets/software/chatgpt.png" alt="ChatGPT"><span class="nm">ChatGPT</span></div>
             <div class="sw" style="--rot:6deg"><img src="assets/software/gemini.png" alt="Gemini"><span class="nm">Gemini</span></div>
+            <div class="sw" style="--rot:-5deg"><img src="assets/software/higgsfield.png" alt="Higgsfield"><span class="nm">Higgsfield</span></div>
+            <div class="sw" style="--rot:5deg"><img src="assets/software/kling.png" alt="Kling"><span class="nm">Kling</span></div>
+            <div class="sw" style="--rot:-4deg"><img src="assets/software/runway.png" alt="Runway"><span class="nm">Runway</span></div>
+            <div class="sw" style="--rot:6deg"><img src="assets/software/magnific.png" alt="Magnific"><span class="nm">Magnific</span></div>
+            <div class="sw" style="--rot:-6deg"><img src="assets/software/heygen.png" alt="HeyGen"><span class="nm">HeyGen</span></div>
+            <div class="sw" style="--rot:4deg"><img src="assets/software/elevenlabs.png" alt="ElevenLabs"><span class="nm">ElevenLabs</span></div>
             <div class="sw add" data-cursor="+">
               <div class="ico"></div><span class="gl">+</span>
               <div class="sw-pop" data-i18n="s2-sw-pop">✦ Siempre estoy aprendiendo nuevas herramientas. Tengo gran facilidad para adaptarme a cualquier software :)</div>
@@ -299,6 +332,7 @@
 
   <!-- ===== 03 · PROYECTOS ===== -->
   <section class="block reveal" id="projects">
+    <div class="proj-stage"><div class="proj-pin">
     <div class="section-head">
       <div class="section-eyebrow" data-i18n="eb-3">Proyectos</div>
     </div>
@@ -316,7 +350,7 @@
         <div class="proj-thumb proj-thumb-img" style="--thumb:#B31D15 url('assets/projects/aden/portada.jpg?v=2') center/contain no-repeat"></div>
         <div class="proj-body">
           <h4>ADEN</h4>
-          <div class="meta" data-i18n="proj-aden-meta">2026 · BUSINESS SCHOOL · ADS EN VIDEO</div>
+          <div class="meta" data-i18n="proj-aden-meta">2026 · BUSINESS SCHOOL · ADS Y LANDINGS</div>
           <p data-i18n="proj-aden-desc">Videos para ads y placas publicitarias para Meta Ads y ChatGPT Ads, con diseño y motion graphics pensados para retener y mejorar el CTR.</p>
           <div class="tags"><span class="tag pink">Motion Graphics</span><span class="tag">Edición</span><span class="tag lime">IA</span></div>
         </div>
@@ -396,11 +430,8 @@
       </div>
     </div>
     </div>
-  </section>
-
-  <!-- ===== 03b · FEED · columnas en movimiento con piezas de cada proyecto ===== -->
-  <section class="block reveal" id="feed" aria-label="Feed de piezas">
-    <div class="feed" id="feed-grid"></div>
+    <div class="proj-prog" aria-hidden="true"><span class="proj-num"></span><div class="proj-bar"><i></i></div></div>
+    </div></div>
   </section>
 
   <!-- ===== 04 · TESTIMONIOS ===== -->
@@ -412,6 +443,7 @@
     <div class="logo-label" data-i18n="logos-label">— marcas y clientes que confiaron en mí —</div>
     <div class="logo-marquee">
       <div class="logo-track" id="logo-track">
+        <span class="logo-item brand" role="img" aria-label="ADEN International Business School" style="--logo:url('assets/logos/aden.png?v=4');--ar:3.52;--h:42px"></span>
         <span class="logo-item brand" role="img" aria-label="Vocable" style="--logo:url('assets/logos/vocable.png');--ar:4.87;--h:26px"></span>
         <span class="logo-item brand" role="img" aria-label="Outrank" style="--logo:url('assets/logos/outrank.png');--ar:4.07;--h:30px"></span>
         <span class="logo-item brand" role="img" aria-label="Revid.ai" style="--logo:url('assets/logos/revid.png');--ar:4.31;--h:28px"></span>
@@ -499,7 +531,17 @@
       <div class="section-eyebrow" data-i18n="eb-5">Hablemos</div>
     </div>
 
-    <p class="contact-intro" data-i18n="s5-intro">¿Tenés un proyecto? ¿Querés trabajar conmigo? ¿O simplemente decirme hola? Estoy disponible acá:</p>
+    <!-- armá tu mensaje: la frase se completa con lo que se elige y sale lista por WhatsApp o email -->
+    <div class="ask">
+      <p class="ask-line" aria-live="polite"></p>
+      <div class="ask-opts" role="group"></div>
+      <div class="ask-go">
+        <a class="ask-btn is-main" id="ask-wa" target="_blank" rel="noopener noreferrer" href="https://wa.me/5492613824773" data-cursor="WHATSAPP" data-i18n="ask-wa">Enviar por WhatsApp</a>
+        <a class="ask-btn" id="ask-mail" href="mailto:constanzamasi02@gmail.com" data-cursor="EMAIL" data-i18n="ask-mail">Enviar por email</a>
+        <button class="ask-copy" id="ask-copy" type="button"></button>
+      </div>
+    </div>
+
 
     <div class="contact-grid">
       <a class="contact" href="mailto:constanzamasi02@gmail.com" data-cursor="EMAIL">
@@ -571,17 +613,32 @@
 </div>
 
 <!-- ===== FOOTER ===== -->
+<!-- animación de armon.ia para el mockup del feed (trazos del manual original) -->
+<template id="marca-tpl"><div class="mc" aria-hidden="true"><svg class="mc-svg" aria-hidden="true">
+        <defs><clipPath id="mc-clip"><rect x="-80" y="200" width="0" height="700"/></clipPath></defs>
+        <g class="mc-cam">
+          <g class="mc-lines"><path pathLength="1" data-x="-300" d="M-2600 384H5000"/><path pathLength="1" data-x="-300" d="M-2600 713H5000"/><path pathLength="1" data-x="-175" d="M658 285.9L-174.7 870.8"/><path pathLength="1" data-x="-141" d="M-141.1 626.3L359.4 626.3"/><path pathLength="1" data-x="-125" d="M-124.6 488.1L286.8 488.1"/><path pathLength="1" data-x="-43" d="M746.3 323.8L-42.8 878"/><path pathLength="1" data-x="-43" d="M292.4 554.8C292.4 647.3 217.4 722.3 124.8 722.3C32.3 722.3 -42.8 647.3 -42.8 554.8C-42.8 462.2 32.3 387.2 124.8 387.2C217.4 387.2 292.4 462.2 292.4 554.8"/><path pathLength="1" data-x="193" d="M193 -4200V5200"/><path pathLength="1" data-x="296" d="M296 -4200V5200"/><path pathLength="1" data-x="353" d="M353 -4200V5200"/><path pathLength="1" data-x="415" d="M522.3 502.4L415.1 502.4C415.1 449.9 463.5 406.7 522.3 406.7C581.2 406.7 629.6 449.9 629.6 502.4C629.6 502.4 629.6 502.5 629.6 502.5L522.3 502.4"/><path pathLength="1" data-x="445" d="M506.3 502.5C506.3 485.5 492.5 471.7 475.5 471.7C458.5 471.7 444.7 485.5 444.7 502.5C444.7 519.5 458.5 533.3 475.5 533.3C492.5 533.3 506.3 519.5 506.3 502.5"/><path pathLength="1" data-x="446" d="M446 -4200V5200"/><path pathLength="1" data-x="655" d="M655 -4200V5200"/><path pathLength="1" data-x="658" d="M780.2 494.2L658 494.2C658 434.5 713.2 385.3 780.2 385.3C847.2 385.3 902.4 434.5 902.4 494.2C902.4 494.3 902.4 494.3 902.4 494.4L780.2 494.2"/><path pathLength="1" data-x="748" d="M748 -4200V5200"/><path pathLength="1" data-x="748" d="M810 496.3C810 479.3 796.2 465.5 779.2 465.5C762.2 465.5 748.4 479.3 748.4 496.3C748.4 513.3 762.2 527.1 779.2 527.1C796.2 527.1 810 513.3 810 496.3"/><path pathLength="1" data-x="810" d="M999.8 617.5C999.8 669.9 957.3 712.4 904.9 712.4C852.5 712.4 810 669.9 810 617.5C810 565 852.5 522.6 904.9 522.6C957.3 522.6 999.8 565 999.8 617.5"/><path pathLength="1" data-x="810" d="M810 -4200V5200"/><path pathLength="1" data-x="905" d="M1027.1 496.1L904.9 496.1C904.9 436.4 960 387.2 1027.1 387.2C1094.1 387.2 1149.3 436.4 1149.3 496.1C1149.3 496.2 1149.3 496.2 1149.3 496.3L1027.1 496.1"/><path pathLength="1" data-x="1000" d="M1057.6 495.2C1057.6 479.2 1044.6 466.2 1028.6 466.2C1012.5 466.2 999.5 479.2 999.5 495.2C999.5 511.3 1012.5 524.3 1028.6 524.3C1044.6 524.3 1057.6 511.3 1057.6 495.2"/><path pathLength="1" data-x="1000" d="M1000 -4200V5200"/><path pathLength="1" data-x="1058" d="M1058 -4200V5200"/><path pathLength="1" data-x="1151" d="M1151 -4200V5200"/><path pathLength="1" data-x="1171" d="M1506.4 554.8C1506.4 647.3 1431.3 722.3 1338.8 722.3C1246.2 722.3 1171.2 647.3 1171.2 554.8C1171.2 462.2 1246.2 387.2 1338.8 387.2C1431.3 387.2 1506.4 462.2 1506.4 554.8"/><path pathLength="1" data-x="1269" d="M1407 557.2C1407 595.4 1376.1 626.3 1337.9 626.3C1299.8 626.3 1268.9 595.4 1268.9 557.2C1268.9 519.1 1299.8 488.1 1337.9 488.1C1376.1 488.1 1407 519.1 1407 557.2"/><path pathLength="1" data-x="1527" d="M1771.6 492.8L1771.6 606.3C1771.1 608.2 1770.9 610.3 1770.9 612.4C1770.9 614.6 1771.1 616.6 1771.6 618.6L1771.6 712.6L1678.2 712.6L1678.2 494.3C1678.3 493.9 1678.3 493.4 1678.3 492.9L1678.3 492.8C1678.3 492.3 1678.3 491.9 1678.2 491.4C1677.5 476 1664.7 463.6 1649.1 463.6C1633 463.6 1619.9 476.7 1619.9 492.8L1619.9 712.6L1526.5 712.6L1526.5 492.8C1526.5 442.1 1566.5 398.9 1619.9 387.1C1629.3 385.1 1639 384 1649.1 384C1659.2 384 1668.9 385.1 1678.2 387.1C1731.6 398.9 1771.6 442 1771.6 492.8"/><path pathLength="1" data-x="1527" d="M1527 -4200V5200"/><path pathLength="1" data-x="1620" d="M1678.3 492.8L1678.3 492.9C1678.3 493.4 1678.3 493.9 1678.2 494.3C1677.5 509.8 1664.7 522 1649.1 522C1633 522 1619.9 508.9 1619.9 492.8C1619.9 476.7 1633 463.6 1649.1 463.6C1664.7 463.6 1677.5 476 1678.2 491.4C1678.3 491.9 1678.3 492.3 1678.3 492.8"/><path pathLength="1" data-x="1620" d="M1620 -4200V5200"/><path pathLength="1" data-x="1678" d="M1678 -4200V5200"/><path pathLength="1" data-x="1772" d="M1772 -4200V5200"/><path pathLength="1" data-x="1829" d="M1922.2 384L1922.2 712.6L1828.8 712.6L1828.8 617.9C1829.1 616.2 1829.3 614.3 1829.3 612.4C1829.3 610.6 1829.1 608.7 1828.8 607L1828.8 384L1922.2 384"/><path pathLength="1" data-x="1829" d="M1829 -4200V5200"/><path pathLength="1" data-x="1922" d="M1922 -4200V5200"/><path pathLength="1" data-x="1879" transform="translate(1922)" d="M746.3 323.8L-42.8 878"/><path pathLength="1" data-x="1747" transform="translate(1922)" d="M658 285.9L-174.7 870.8"/><path pathLength="1" data-x="1781" transform="translate(1922)" d="M-141.1 626.3L359.4 626.3"/><path pathLength="1" data-x="1797" transform="translate(1922)" d="M-124.6 488.1L286.8 488.1"/><path pathLength="1" data-x="1879" transform="translate(1922)" d="M292.4 554.8C292.4 647.3 217.4 722.3 124.8 722.3C32.3 722.3 -42.8 647.3 -42.8 554.8C-42.8 462.2 32.3 387.2 124.8 387.2C217.4 387.2 292.4 462.2 292.4 554.8"/><path pathLength="1" data-x="2115" d="M2115 -4200V5200"/><path pathLength="1" data-x="2218" d="M2218 -4200V5200"/><path pathLength="1" data-x="2275" d="M2275 -4200V5200"/></g>
+          <g clip-path="url(#mc-clip)"><g class="mc-word" transform="matrix(4.272 0 0 4.272 -4431.3 -637.2)"><path d="M1074.7 301.5C1074.7 309.4 1068.3 315.8 1060.4 315.8C1052.5 315.8 1046.1 309.4 1046.1 301.5C1046.1 293.6 1052.5 287.2 1060.4 287.2C1068.3 287.2 1074.7 293.6 1074.7 301.5"/><path d="M1124 315.1L1109.8 315.1C1102 315.1 1095.8 306.9 1092.6 300L1085.2 284.4C1083 279.9 1080.6 276 1077.4 272.4C1072.7 267.3 1066.3 264.3 1059.3 264.3L1049.8 264.3L1049.8 241.8L1062 241.9C1066.2 241.9 1070.2 242.7 1074.2 243.8C1082.6 246.2 1089.8 250.8 1095.5 257.3C1099.3 261.6 1102.4 266.3 1105 271.5L1111.6 284.8C1113 287.5 1114.6 290 1117.1 291.8C1118.2 292.7 1119.8 292.8 1121.1 292.8L1124 292.8"/><path d="M1185.2 266.9L1171.1 266.9C1167.6 266.9 1164.6 268.1 1162.2 270.5C1159.7 273 1158.5 275.9 1158.5 279.4L1158.5 315L1133.4 315L1133.4 279.4C1133.4 269 1137.1 260.1 1144.4 252.8C1151.8 245.5 1160.7 241.8 1171.1 241.8L1185.2 241.8L1185.2 266.9"/><path d="M1306.7 265.2L1306.7 265.2L1306.7 315.8L1284.9 315.8L1284.9 265C1284.9 261.3 1281.9 258.2 1278.1 258.2C1274.4 258.2 1271.3 261.3 1271.3 265L1271.3 294.9C1270.6 306.5 1261 315.7 1249.2 315.7C1236.9 315.7 1227 305.8 1227 293.6L1227 265.2L1227 265.2C1227 261.3 1223.8 258 1219.8 258C1215.9 258 1212.6 261.3 1212.6 265.2L1212.6 265.2L1212.6 315.8L1190.8 315.8L1190.8 265.2C1190.8 253.4 1200.1 243.3 1212.6 240.4C1214.9 239.9 1217.4 239.6 1219.9 239.6C1222.4 239.6 1224.7 239.9 1227 240.4C1239.6 243.2 1249 253.3 1249 265.2C1249 253.2 1258.6 243.1 1271.3 240.4C1273.4 240 1275.6 239.8 1277.8 239.8C1280.3 239.8 1282.6 240 1284.9 240.5C1297.4 243.3 1306.7 253.4 1306.7 265.2"/><path d="M1350.4 295.6C1341.5 295.6 1334.3 288.4 1334.3 279.5C1334.3 270.6 1341.5 263.3 1350.4 263.3C1359.3 263.3 1366.6 270.6 1366.6 279.5C1366.6 288.4 1359.3 295.6 1350.4 295.6M1350.6 239.8C1329 239.8 1311.4 257.3 1311.4 278.9C1311.4 295.9 1322.3 310.4 1337.5 315.8C1341.6 317.3 1346 318.1 1350.6 318.1C1355.2 318.1 1359.6 317.3 1363.8 315.8C1378.9 310.4 1389.8 295.9 1389.8 278.9C1389.8 257.3 1372.2 239.8 1350.6 239.8"/><path d="M1451.8 265L1451.8 291.5C1451.6 292 1451.6 292.4 1451.6 292.9C1451.6 293.4 1451.6 293.9 1451.8 294.4L1451.8 316.4L1429.9 316.4L1429.9 265.3C1430 265.2 1430 265.1 1430 265L1430 265C1430 264.9 1430 264.8 1429.9 264.6C1429.8 261 1426.8 258.2 1423.1 258.2C1419.4 258.2 1416.3 261.2 1416.3 265L1416.3 316.4L1394.5 316.4L1394.5 265C1394.5 253.1 1403.8 243 1416.3 240.3C1418.5 239.8 1420.8 239.5 1423.1 239.5C1425.5 239.5 1427.8 239.8 1429.9 240.3C1442.4 243 1451.8 253.1 1451.8 265"/></g><g class="mc-i" transform="matrix(4.272 0 0 4.272 -4431.3 -637.2)"><path d="M1486.9 241.8L1486.9 316.4L1465.1 316.4L1465.1 294.9C1465.2 294.5 1465.2 294 1465.2 293.6C1465.2 293.2 1465.2 292.8 1465.1 292.4L1465.1 241.8L1486.9 241.8"/></g><g class="mc-iso0" transform="matrix(4.272 0 0 4.272 -4431.3 -637.2)"><path d="M1524.5 301.5C1524.5 309.4 1518.1 315.8 1510.2 315.8C1502.3 315.8 1495.9 309.4 1495.9 301.5C1495.9 293.6 1502.3 287.2 1510.2 287.2C1518.1 287.2 1524.5 293.6 1524.5 301.5"/><path d="M1573.8 315.1L1559.7 315.1C1551.8 315.1 1545.7 306.9 1542.4 300L1535 284.4C1532.9 279.9 1530.5 276 1527.2 272.4C1522.5 267.3 1516.2 264.3 1509.2 264.3L1499.7 264.3L1499.7 241.8L1511.8 241.9C1516.1 241.9 1520 242.7 1524.1 243.8C1532.5 246.2 1539.6 250.8 1545.4 257.3C1549.2 261.6 1552.3 266.3 1554.9 271.5L1561.5 284.8C1562.9 287.5 1564.5 290 1566.9 291.8C1568 292.7 1569.6 292.8 1570.9 292.8L1573.8 292.8"/></g></g>
+        </g>
+      </svg><div class="mc-pal" aria-hidden="true">
+        <i style="background:#F7F4F2;color:#151314"><b>White Teeth</b>#F7F4F2</i>
+        <i style="background:#151314;color:#F7F4F2"><b>Black Night</b>#151314</i>
+        <i style="background:#F15228;color:#F7F4F2"><b>Apocaliptic Orange</b>#F15228</i>
+        <i style="background:#30588A;color:#F7F4F2"><b>Blue Fire</b>#30588A</i>
+      </div><div class="mc-tile" aria-hidden="true"><svg viewBox="1489 232 92 92"><g fill="#F15228"><path d="M1524.5 301.5C1524.5 309.4 1518.1 315.8 1510.2 315.8C1502.3 315.8 1495.9 309.4 1495.9 301.5C1495.9 293.6 1502.3 287.2 1510.2 287.2C1518.1 287.2 1524.5 293.6 1524.5 301.5"/><path d="M1573.8 315.1L1559.7 315.1C1551.8 315.1 1545.7 306.9 1542.4 300L1535 284.4C1532.9 279.9 1530.5 276 1527.2 272.4C1522.5 267.3 1516.2 264.3 1509.2 264.3L1499.7 264.3L1499.7 241.8L1511.8 241.9C1516.1 241.9 1520 242.7 1524.1 243.8C1532.5 246.2 1539.6 250.8 1545.4 257.3C1549.2 261.6 1552.3 266.3 1554.9 271.5L1561.5 284.8C1562.9 287.5 1564.5 290 1566.9 291.8C1568 292.7 1569.6 292.8 1570.9 292.8L1573.8 292.8"/></g></svg></div><div class="mc-pages"><img data-src="assets/feed/car/armonia-armonia-01.jpg" alt="" decoding="async"><img data-src="assets/feed/car/armonia-armonia-03.jpg" alt="" decoding="async"><img data-src="assets/feed/car/armonia-armonia-02.jpg" alt="" decoding="async"><img data-src="assets/feed/car/armonia-armonia-08.jpg" alt="" decoding="async"><img data-src="assets/feed/car/armonia-armonia-06.jpg" alt="" decoding="async"><img data-src="assets/feed/car/armonia-armonia-10.jpg" alt="" decoding="async"></div></div></template>
+
 <footer class="footer">
   <div class="foot-inner">
     <div class="foot-top">
-      <div class="foot-name" style="color: rgb(254, 247, 235)">MARÍA CONSTANZA
-MASI PINO</div>
-      <a class="foot-email" href="mailto:constanzamasi02@gmail.com" data-cursor="EMAIL">constanzamasi02@gmail.com</a>
+      <p class="foot-tag" data-i18n="foot-tag">Diseñemos algo que merezca ser recordado</p>
+      <div class="foot-cta">
+        <a class="foot-btn" id="foot-wa" href="https://wa.me/5492613824773" target="_blank" rel="noopener noreferrer" data-cursor="WA" data-i18n="foot-wa">Contame tu proyecto</a>
+        <p class="foot-alt"><span data-i18n="foot-alt">o escribime a</span> <a class="foot-email" href="mailto:constanzamasi02@gmail.com" data-cursor="EMAIL">constanzamasi02@gmail.com</a></p>
+      </div>
     </div>
-    <p class="foot-tag" data-i18n="foot-tag">Diseñemos algo que merezca
-ser recordado
-</p>
-    <div class="foot-social">
+    <div class="foot-bottom">
+      <p class="copyright" data-i18n="foot-copy">© 2026 María Constanza Masi Pino — Todos los derechos reservados</p>
+      <div class="foot-social">
       <a href="https://www.instagram.com/mconstanzamasi/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" data-cursor="IG">
         <svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.92 5.92 0 0 0-2.13 1.39A5.92 5.92 0 0 0 .62 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.32.79.74 1.46 1.39 2.13a5.92 5.92 0 0 0 2.13 1.39c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.92 5.92 0 0 0 2.13-1.39 5.92 5.92 0 0 0 1.39-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.92 5.92 0 0 0-1.39-2.13A5.92 5.92 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm6.4-11.85a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44z"/></svg>
       </a>
@@ -592,14 +649,12 @@ ser recordado
         <svg viewBox="0 0 24 24"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.2.5 7.8 5.3L19.8 6H4.2ZM20 7.7l-7.4 5a1 1 0 0 1-1.2 0L4 7.7V18.5c0 .3.2.5.5.5h15a.5.5 0 0 0 .5-.5V7.7Z"/></svg>
       </a>
     </div>
-    <div class="foot-bottom">
-      <p class="copyright" data-i18n="foot-copy">© 2026 María Constanza Masi Pino — Todos los derechos reservados</p>
       <a class="foot-back" href="#top" data-cursor="ARRIBA" data-i18n="foot-back">↑ volver arriba</a>
     </div>
   </div>
 </footer>
 
-<script src="app.js?v=20261215e"></script>
+<script src="app.js?v=20261225q"></script>
 <!-- El panel de edición "Tweaks" (tweaks.jsx) ya no se carga en la web publicada:
      cargaba React + Babel (~3 MB) solo para aplicar valores que ya están fijos en styles.css. -->
 
